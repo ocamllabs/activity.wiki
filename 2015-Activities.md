@@ -1,0 +1,139 @@
+# **Conferences**
+
+**JFLA: 7th January**
+
+* [Mergeable Persistent Data Structures](http://gazagnaire.org/pub/FGM15.pdf). Benjamin Farinier, Thomas Gazagnaire and Anil Madhavapeddy.
+
+**Bob Konf: 22nd January**
+
+* Keynote: [Towards Functional Operating Systems](http://decks.openmirage.org/bob15#/6). Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=DJuORegesyw)
+
+**FOSDEM: 6th February**
+
+* [Unikernel demo](http://amirchaudhry.com/unikernel-arm-demo-fosdem/) in the Xen Booth. Amir Chaudhry.
+
+**QCon: 5th March**
+
+* [Building Functional Infrastructure with MirageOS](http://decks.openmirage.org/qconlondon15). Anil Madhavapeddy.
+
+**USENIX NSDI: 6th May**
+
+* [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
+
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnart on behalf of David Kaloper-Mersinjak, Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
+
+**IFIP: 26th May**
+
+* Working Group 2.8. [Immutable Distributed Infrastructure for Unikernels](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/33/slides/Anil.pdf). Anil Madhavapeddy.
+
+**QCon: 10th June**
+
+* [Designing Secure Services with Unikernels - A Tough Nut to Crack](http://decks.openmirage.org/qcon15-mirage#/). Anil Madhavapeddy.
+
+**FPX: 11th June**
+
+* [Build Your Own Effects](https://github.com/ocamllabs/papers/blob/master/fpx-algebraic-effects-talk/slides/build-your-own-effects.pdf). Jeremy Yallop.
+
+**QCon: 12th June**
+
+* [Functional Distributed Programming with Irmin](https://drive.google.com/file/d/0BxF8GAdhXovPR3MxOWtyMFZ0MTQ/view). Anil Madhavapeddy on behalf of Benjamin Farinier, Thomas Gazagnaire, Thomas Leonard and Mindy Preston.
+
+**TNG Big TechDay: 12th June**
+
+* [Nymote: Git Your Own Cloud Here](http://decks.openmirage.org/bigtechday8). Richard Mortier. [**Video**](https://www.youtube.com/watch?v=J9UGqO86CfE)
+
+**SIGPLAN PLDI: 16th June**
+
+* [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan.
+
+**PolyConf: 4th July**
+
+* [MISO: The Toolstack for Distributed Personal Clouds](https://speakerdeck.com/amirmc/unikernels). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=zi2TdMXs7Cc)
+
+**ECOOP: 6th July**
+
+* Immutable Distributed Infrastructure with Unikernels. Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=et80JDHL1MM)
+
+**Source Code: 14th August**
+
+* [MirageOS: Leaving Legacy Behind - A Clean-Slate Approach to Operating Systems](https://sourcecode.berlin/2015/08/14/hannes-mehnert-mirageos-leaving-legacy-behind-a-clean-slate-approach-to-operating-systems/). Hannes Mehnert. [**Video**](https://www.youtube.com/watch?v=PTtI8hpR7hQ)
+
+**Aarhus: 19th August**
+
+* [Personal Data: Thinking Inside the Box](https://github.com/ocamllabs/papers/blob/master/Aarhus15/arxiv-1501.04737v1.pdf). Richard Mortier.
+
+**OCaml 2015: 4th September**
+
+* [Persistent Networking with Irmin and MirageOS](http://decks.openmirage.org/ocaml15-irminnet). Mindy Preston, on behalf of Maghus Skjegstad, Thomas Gazagnaire, Richard Mortier and Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=nUJYGFJDVVo&index=12&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
+
+* [The State of the OCaml Platform](https://github.com/ocamllabs/papers/blob/master/OCaml15-Platform/abstract.pdf). Anil Mahavapeddy, on behalf of Amir Chaudhry, Thomas Gazagnaire, Jeremy Yallop and David Sheets. [**Video**](https://www.youtube.com/watch?v=dEUMNuE4rxc&index=7&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
+
+* [Modular Macros](https://github.com/ocamllabs/papers/blob/master/OCaml15-Macros/macros.pdf). Jeremy Yallop and Leo White.
+
+* [Effective Concurrency Through Algebraic Effects](http://kcsrk.info/papers/effects_ocaml15.pdf). Stephen Dolan, Leo White, KC Sivaramakrishnan, Jeremy Yallop and Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=jZB8CZRRuEo&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS&index=10)
+
+* [A Review of the Growth of the OCaml Community](https://github.com/ocamllabs/papers/blob/master/OCaml15-Community/community-growth.md). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=L4bRNN-HEIU&index=11&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
+
+**Software Circus: 10th September**
+
+* [Git Your Own Immutable Infrastructure via Unikernels](https://github.com/ocamllabs/papers/blob/master/irmin/2015.09.SoftwareCircus/irmin/presentation.pdf). Anil Madhavapeddy.
+
+**Strange Loop: 26th September**
+
+* [Non-Imperative Network Programming](http://decks.openmirage.org/strangeloop15#/). Mindy Preston. [**Video**](https://www.youtube.com/watch?v=GNc1t6Q5Dls&index=56&list=PLcGKfGEEONaCIl5eU53uPBnRJ9rbIH32R)
+
+**SOSP: 5th October**
+
+* [SibylFS: Formal Specification and Oracle-Based Testing for POSIX and Real-World File Systems](http://www.tom-ridge.com/resources/2015-10-05_sibylfs_sosp_talk/sospv2.html#(1)). Tom Ridge on behalf of David Sheets, Thomas Tuerk, Andrea Giugliano, Anil Madhavapeddy and Peter Sewell.
+
+**LAMBDA World: 24th October**
+
+* [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting]
+
+***
+
+# **Other talks/presentations**
+
+**Imperial College: 21st January**
+
+* Seminar for students. [Unikernels: A Principled Foundation for Networked Services](http://decks.openmirage.org/ic15-seminar#/). Anil Madhavapeddy.
+
+**T2: 16th March**
+
+* T2 EU 2014 Project Review. [Irmin: Mergeable Persistent Data Structures](https://github.com/ocamllabs/papers/blob/master/irmin/2015.03.T2-review/irmin/presentation.pdf). Anil Madhavapeddy.
+
+**TU Darmstadt: 18th March**
+
+* Seminar for students. [State of the Mirage](http://decks.openmirage.org/darmstadt-seminar). Jon Crowcroft.
+
+**S-RELPS: 30th April**
+
+* [South of England Regional Programming Seminar](http://dominic-mulligan.co.uk/?page_id=195). Organised by Ohad Kammar, Dominic Mulligan and Jeremy Yallop. 
+
+***
+
+# **Meetups/Compiler Hacking**
+
+**OUPS: 20th January**
+
+* OCaml User Meeting in Paris. [Irmin: A Git-like Distributed Library](http://gazagnaire.org/pub/2015.01.OUPS.pdf). Thomas Gazagnaire.
+
+**OCL: 5th February**
+
+* 9th Compiler Hacking Session at the Computer Lab. Talk from Oleg Kiselyov: [Generating Code with Polymorphic Let](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html).
+
+**OCL: 28th August**
+
+* [10th Compiler Hacking Session](http://ocamllabs.github.io/compiler-hacking/2015/08/20/mini-workshop.html) at the Computer Lab. Including ML and OCaml talks in the afternoon prior to hacking session in the evening.
+
+***
+
+# **Papers**
+
+**ACM SIGOPS: January**
+
+* [Raft Refloated - Do We Have Consensus?](https://www.cl.cam.ac.uk/~ms705/pub/papers/2015-osr-raft.pdf) Heidi Howard, Malte Schwarzkopf, Anil Madhavapeddy and Jon Crowcroft.
+
+**arXiv: 20th January**
+
+* [Personal Data: Thinking Inside the Box](http://arxiv.org/pdf/1501.04737v1.pdf). Hamed Haddadi, Heidi Howard, Amir Chaudhry, Jon Crowcroft, Anil Madhavapeddy and Richard Mortier.
