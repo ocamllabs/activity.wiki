@@ -156,9 +156,13 @@
 
 # **Papers**
 
-**ACM CACM: January**
+**ACM - January**
 
-* [Unikernels: The Rise of the Virtual Library Operating System](http://cacm.acm.org/magazines/2014/1/170866-unikernels/abstract). Anil Madhavapeddy and David Scott.
+* [Unikernels: The Rise of the Virtual Library Operating System](http://cacm.acm.org/magazines/2014/1/170866-unikernels/abstract). Anil Madhavapeddy and David Scott. _Communications of the ACM, January 2014, Vol 57, Number 1._
+
+**FLOPS - June**
+
+* [Lightweight and Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. _[Published] in the Journal of Functional and Logic Programming, Volume 8475 of the series Lecture Notes in Computer Science pp 119-135._
 
 **ARC: 20th July**
 
