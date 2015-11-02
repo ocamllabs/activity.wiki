@@ -125,3 +125,7 @@ At Jane Street, NY. [Making OCaml for the Masses](http://www.meetup.com/NYC-OCam
 
 * [Concise Analysis using Implication Algebras for Task-Local Memory Optimisation](http://www.lpw25.net/sas2013.pdf). Leo White and Alan Mycroft. _Static Analysis_
 _Volume 7935 of the series Lecture Notes in Computer Science pp 433-453_.
+
+**FOCI August**
+
+* [Lost in the Edge: Finding Your Way with DNSSEC Signposts](http://anil.recoil.org/papers/2013-foci-signposts.pdf). Anil Madhavapeddy, Charalampos Rotsos, Heidi Howard, David Sheets, Richard Mortier, Amir Chaudhry and Jon Crowcroft.
