@@ -62,7 +62,7 @@
 
 **Real World OCaml: 7th November**
 
-* Book is released!
+* Book is released! [Real World OCaml. Functional Programming for the Masses](https://realworldocaml.org/).
 
 **Facebook: 14th November**
 
@@ -132,4 +132,8 @@ _Volume 7935 of the series Lecture Notes in Computer Science pp 433-453_.
 
 **JFP - November**
 
-* [Commercial Users of Functional Programming 2012 Workshop Report](http://anil.recoil.org/papers/drafts/2012-cufp-scribe-DRAFT.pdf). Michael Sperber and Anil Madhavapeddy. _Published in the Journal of Functional Programming, Cambridge University Press, January 2014 / Volume 23 / Issue 06 / 2013, pp 701-712._
+* [Commercial Users of Functional Programming 2012 Workshop Report](http://anil.recoil.org/papers/drafts/2012-cufp-scribe-DRAFT.pdf). Michael Sperber and Anil Madhavapeddy. _Published in the Journal of Functional Programming, Cambridge University Press / Volume 23 / Issue 06 / 2013, pp 701-712._
+
+**ACM - November**
+
+* [Trevi: Watering Down Storage Hotspots with Cool Fountain Codes](http://anil.recoil.org/papers/2013-hotnets-trevi.pdf). Anil Madhavapeddy, George Parisis, Toby Moncaster and Jon Crowcroft. _[Proceedings](http://conferences.sigcomm.org/hotnets/2013/cfp.shtml) of the Twelfth ACM Workshop on Hot Topics in Networks. Article No. 22._
