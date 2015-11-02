@@ -116,3 +116,7 @@ At Jane Street, NY. [Making OCaml for the Masses](http://www.meetup.com/NYC-OCam
 ***
 
 # **Papers**
+
+**ASPLOS March**
+
+* Unikernels: [Library Operating Systems for the Cloud](http://anil.recoil.org/papers/2013-asplos-mirage.pdf). 2013 ACM 978-1-4503-1870-9/13/03. Anil Madhavapeddy, Richard Mortier, Charalampos Rotsos, David Scott, Balraj Singh, Thomas Gazagnaire, Steven Smith, Steven Hand and Jon Crowcroft.
