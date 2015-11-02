@@ -162,7 +162,7 @@
 
 **FLOPS - June**
 
-* [Lightweight and Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. _[Published]_ in the Journal of Functional and Logic Programming, Volume 8475 of the series Lecture Notes in Computer Science pp 119-135._
+* [Lightweight and Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. _Published in the Journal of Functional and Logic Programming, Volume 8475 of the series Lecture Notes in Computer Science pp 119-135._
 
 **ARC: 20th July**
 
