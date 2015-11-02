@@ -119,9 +119,9 @@ At Jane Street, NY. [Making OCaml for the Masses](http://www.meetup.com/NYC-OCam
 
 **ACM March**
 
-* [Unikernels: Library Operating Systems for the Cloud](http://anil.recoil.org/papers/2013-asplos-mirage.pdf). Anil Madhavapeddy, Richard Mortier, Charalampos Rotsos, David Scott, Balraj Singh, Thomas Gazagnaire, Steven Smith, Steven Hand and Jon Crowcroft. 2013 ACM 978-1-4503-1870-9/13/03. [Published](http://dl.acm.org/citation.cfm?id=2451167) in ASPLOS '13, ACM SIGARCH Computer Architecture News and ACM SIGPLAN Notices.
+* [Unikernels: Library Operating Systems for the Cloud](http://anil.recoil.org/papers/2013-asplos-mirage.pdf). Anil Madhavapeddy, Richard Mortier, Charalampos Rotsos, David Scott, Balraj Singh, Thomas Gazagnaire, Steven Smith, Steven Hand and Jon Crowcroft. 2013 ACM 978-1-4503-1870-9/13/03. [Published](http://dl.acm.org/citation.cfm?id=2451167) in _ASPLOS '13, ACM SIGARCH Computer Architecture News and ACM SIGPLAN Notices_.
 
-***SAS March***
+**SAS March**
 
-* [Concise Analysis using Implication Algebras for Task-Local Memory Optimisation](http://www.lpw25.net/sas2013.pdf). Leo White and Alan Mycroft. Static Analysis
-Volume 7935 of the series Lecture Notes in Computer Science pp 433-453.
+* [Concise Analysis using Implication Algebras for Task-Local Memory Optimisation](http://www.lpw25.net/sas2013.pdf). Leo White and Alan Mycroft. _Static Analysis_
+_Volume 7935 of the series Lecture Notes in Computer Science pp 433-453_.
