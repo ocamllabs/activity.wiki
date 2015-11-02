@@ -40,13 +40,13 @@
 
 * [Multicore Ocaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_1.pdf). Stephen Dolan, Leo White and Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=FzmQTC_X5R4&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
-* [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard. [**Slides**](https://ocaml.org/meetings/ocaml/2014/0install-slides.pdf) [**Video**](https://www.youtube.com/watch?v=dYRT6z0NGII&list=UUP9g4dLR7xt6KzCYntNqYcw)
+* [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard. [**Slides**](https://ocaml.org/meetings/ocaml/2014/0install-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=dYRT6z0NGII&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
-* [Transport Layer Security Purely in OCaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocaml-tls-slides.pdf) [**Video**](https://www.youtube.com/watch?v=hJk2lQXbkNk&list=UUP9g4dLR7xt6KzCYntNqYcw)
+* [Transport Layer Security Purely in OCaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocaml-tls-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=hJk2lQXbkNk&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
-* [The OCaml Platform v1.0](https://ocaml.org/meetings/ocaml/2014/ocaml2014_7.pdf). Anil Madhavapeddy on behalf of Amir Chaudhry, Jeremie Diminio, Thomas Gazagnaire, Louis Gesbert, Thomas Leonard, David Sheets, Mark Shinwell, Leo White and Jeremy Yallop. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocl-platform-2014-slides.pdf) [**Video**](https://www.youtube.com/watch?v=jxhtpQ5nJHg&list=UUP9g4dLR7xt6KzCYntNqYcw)
+* [The OCaml Platform v1.0](https://ocaml.org/meetings/ocaml/2014/ocaml2014_7.pdf). Anil Madhavapeddy on behalf of Amir Chaudhry, Jeremie Diminio, Thomas Gazagnaire, Louis Gesbert, Thomas Leonard, David Sheets, Mark Shinwell, Leo White and Jeremy Yallop. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocl-platform-2014-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=jxhtpQ5nJHg&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
-* [Irminsule: A Branch-Consistent Distributed Library Database](https://ocaml.org/meetings/ocaml/2014/ocaml2014_11.pdf). Thomas Gazagnaire on behalf of Amir Chaudhry, Anil Madhavapeddy, Richard Mortier, David Scott, David Sheets, Gregory Tsipenyuk and Jon Crowcroft. [**Slides**](https://ocaml.org/meetings/ocaml/2014/irmin-slides.pdf) [**Video**] (https://www.youtube.com/watch?v=_RzF1mAHUAA&list=UUP9g4dLR7xt6KzCYntNqYcw)
+* [Irminsule: A Branch-Consistent Distributed Library Database](https://ocaml.org/meetings/ocaml/2014/ocaml2014_11.pdf). Thomas Gazagnaire on behalf of Amir Chaudhry, Anil Madhavapeddy, Richard Mortier, David Scott, David Sheets, Gregory Tsipenyuk and Jon Crowcroft. [**Slides**](https://ocaml.org/meetings/ocaml/2014/irmin-slides.pdf) / [**Video**] (https://www.youtube.com/watch?v=_RzF1mAHUAA&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
 **Haskell Symposium: 5th September**
 
