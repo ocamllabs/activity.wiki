@@ -87,15 +87,15 @@
 
 **OCL: 1st February**
 
-Compiler Hacking Session at Makespace.
+* Compiler Hacking Session at Makespace.
 
 **OCL: 18th April**
 
-Compiler Hacking Session at Makespace.
+* Compiler Hacking Session at Makespace.
 
 **NYC OCaml Meetup: 7th May**
 
-At Jane Street, NY. [Making OCaml for the Masses](http://www.meetup.com/NYC-OCaml/events/117222022/). Anil Madhavapeddy, Amir Chaudhry, Leo White and Thomas Gazagnaire.
+* At Jane Street, NY. [Making OCaml for the Masses](http://www.meetup.com/NYC-OCaml/events/117222022/). Anil Madhavapeddy, Amir Chaudhry, Leo White and Thomas Gazagnaire.
 
 **OCL: 27th July**
 
