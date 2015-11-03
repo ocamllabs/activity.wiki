@@ -180,13 +180,15 @@ David Sheets and Gregory Tsipenyuk
 
 * [Transport Layer Security purely in OCaml](http://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper Mersinjak.
 
+* [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard.
+
 **ACM SIGPLAN ML - September**
 
 _Papers published in the Electronic Proceedings in Theoretical Computer Science._
 
 * [Modular Implicits](http://www.lpw25.net/ml2014.pdf). Leo White, Frederic Bour and Jeremy Yallop.
 
-*[Metaprogramming with ML Modules in the MirageOS](https://c10109cf-a-62cb3a1a-s-sites.googlegroups.com/site/mlworkshoppe/Gazagnaire-abstract.pdf?attachauth=ANoY7cq9TDU86GEtNhQDrA5vt4bvbvM1nTlRl_kznNYp0beNVPRR1wBsFdlG-d8Bm0qNgoyqMQZjzKgxzCAv9N7sBsNoRK9CHCciOIXgTeD84x82swVhslf6jB3vXmQJNguBqL7WqrwpW9hJj2QQd8__YBGp_XCxyQYn7PCizVB5eEuzCYL8_e3uqqgfQtmq7dZ_8VhKzB1znSqR-e5Bd6ji9bgMFEv7cKBoAKTQWjgdzW-Vg1QAL08%3D&attredirects=0). Anil Madhavapeddy, Thomas Gazagnaire, David Scott and Richard Mortier.
+* [Metaprogramming with ML Modules in the MirageOS](https://c10109cf-a-62cb3a1a-s-sites.googlegroups.com/site/mlworkshoppe/Gazagnaire-abstract.pdf?attachauth=ANoY7cq9TDU86GEtNhQDrA5vt4bvbvM1nTlRl_kznNYp0beNVPRR1wBsFdlG-d8Bm0qNgoyqMQZjzKgxzCAv9N7sBsNoRK9CHCciOIXgTeD84x82swVhslf6jB3vXmQJNguBqL7WqrwpW9hJj2QQd8__YBGp_XCxyQYn7PCizVB5eEuzCYL8_e3uqqgfQtmq7dZ_8VhKzB1znSqR-e5Bd6ji9bgMFEv7cKBoAKTQWjgdzW-Vg1QAL08%3D&attredirects=0). Anil Madhavapeddy, Thomas Gazagnaire, David Scott and Richard Mortier.
 
 * [Type-Level Module Aliases: Independent and Equal](https://c10109cf-a-62cb3a1a-s-sites.googlegroups.com/site/mlworkshoppe/modalias.pdf?attachauth=ANoY7coqd8UY5nrJsJVvwyZVO-L9SH0gvonapPEdUfOAZBTuHrikKPxRZhORMZp0nR8-bWI6kBxr2Ykcb7m6hbvi1W_n3i78ZKrICra-3JO50nir1Mvcmvz8urtKKZt1MPGL7Z7Kf7upcXvZD-a-JU0qMNAoiVOe6G8aOJ4C5AzwFosNINshCkad3Hk9wEXhw6gnYbsu61KUcENRc7cx0dOSgbKQaRcVJw%3D%3D&attredirects=0). Jacques Garrigue and Leo White.
 
