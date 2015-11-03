@@ -164,7 +164,7 @@
 
 * [Lightweight and Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. _[Published](http://link.springer.com/chapter/10.1007/978-3-319-07151-0_8) in the Journal of Functional and Logic Programming, Volume 8475 of the series Lecture Notes in Computer Science pp 119-135._
 
-**ARC: 20th July**
+**ARC - 20th July**
 
 * [Analysis of Raft Consensus - Technical Report](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-857.pdf). Heidi Howard.
 
