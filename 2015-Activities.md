@@ -28,6 +28,10 @@
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
 
+**HCSS: 6th May**
+
+* [Not-Quite-So-Broken TLS](http://cps-vo.org/node/19219). David Kaloper Meršinjak on behalf of Hannes Mehnert, Anil Madhavapeddy and Peter Sewell.
+
 **IFIP WG2.8: 26th May** (Kefalonia, Greece)
 
 * Working Group 2.8. [Immutable Distributed Infrastructure for Unikernels](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/33/slides/Anil.pdf). Anil Madhavapeddy.
@@ -66,7 +70,7 @@
 
 **USENIX Security: 12th August**
 
-* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnert and David Kaloper-Mersinjak (plus Anil Madhavapeddy and Peter Sewell). [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnert and David Kaloper Meršinjak on behalf of Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
 
 **Aarhus: 19th August**
 
@@ -183,4 +187,4 @@ Volume 49 Issue 1, January 2015, Pages 12-21._
 
 **USENIX SECURITY - August**
 
-* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). David Kaloper-Mersinjak, Hannes Mehnert, Anil Madhavapeddy, Peter Sewell _Published in the Proceedings of the 24th USENIX Security Symposium._
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). David Kaloper Meršinjak, Hannes Mehnert, Anil Madhavapeddy, Peter Sewell _Published in the Proceedings of the 24th USENIX Security Symposium._
