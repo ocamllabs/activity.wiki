@@ -96,6 +96,10 @@
 
 * [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting](http://www.lambda.world/schedule/#session-12)
 
+**CodeMesh: 3rd November**
+
+• [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/)
+
 ***
 
 # **Other talks/presentations**
