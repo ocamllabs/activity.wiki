@@ -50,7 +50,7 @@
 
 **PolyConf: 4th July**
 
-* [MISO: The Toolstack for Distributed Personal Clouds](https://speakerdeck.com/amirmc/unikernels). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=zi2TdMXs7Cc)
+* [Unikernels!](http://amirchaudhry.com/unikernels-polyconf-2015/). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=zi2TdMXs7Cc) ([*Fixed video](https://www.youtube.com/watch?v=nZLy19eRWLk))
 
 **ECOOP: 6th July**
 
