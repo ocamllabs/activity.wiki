@@ -4,11 +4,11 @@
 
 * [Mergeable Persistent Data Structures](http://gazagnaire.org/pub/FGM15.pdf). Benjamin Farinier, Thomas Gazagnaire and Anil Madhavapeddy.
 
-**Real World Crypto: 7th January**, London
+**Real World Crypto: 7th January**  (London, UK)
 
 * TODO Hannes gave a lightning talk on Nqsb-TLS.
 
-**Bob Konf: 22nd January**
+**Bob Konf: 22nd January** (Berlin, Germany)
 
 * Keynote: [Towards Functional Operating Systems](http://decks.openmirage.org/bob15#/6). Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=DJuORegesyw)
 
@@ -20,7 +20,7 @@
 
 * [Building Functional Infrastructure with MirageOS](http://decks.openmirage.org/qconlondon15). Anil Madhavapeddy.
 
-**Morgan Stanley CTO Summit: 15th March** (London)
+**Morgan Stanley CTO Summit: 15th March** (London, UK)
 
 * Unikernel talks, and panel on the future of cloud computing.
 
@@ -28,7 +28,7 @@
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
 
-**HCSS: 6th May**
+**HCSS: 6th May** (Annapolis, MD, USA)
 
 * [Not-Quite-So-Broken TLS](http://cps-vo.org/node/19219). David Kaloper Meršinjak on behalf of Hannes Mehnert, Anil Madhavapeddy and Peter Sewell.
 
@@ -44,6 +44,10 @@
 
 * [Build Your Own Effects](https://github.com/ocamllabs/papers/blob/master/fpx-algebraic-effects-talk/slides/build-your-own-effects.pdf). Jeremy Yallop.
 
+**FMATS: 11th June** (Cambridge, UK)
+
+* [Talk on safe TLS stack work](http://verificationinstitute.org/event/fourth-workshop-on-formal-methods-and-tools-for-security-fmats4/). Hannes Mehnert. Fourth Workshop on Formal Methods And Tools for Security
+
 **QCon: 12th June**
 
 * [Functional Distributed Programming with Irmin](https://drive.google.com/file/d/0BxF8GAdhXovPR3MxOWtyMFZ0MTQ/view). Anil Madhavapeddy on behalf of Benjamin Farinier, Thomas Gazagnaire, Thomas Leonard and Mindy Preston.
@@ -56,7 +60,7 @@
 
 * [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan.
 
-**Enthusiasticon (Source Code Berlin): 20th June**
+**Enthusiasticon (Source Code Berlin): 20th June** (Berlin, Germany)
 
 * [MirageOS: Leaving Legacy Behind - A Clean-Slate Approach to Operating Systems](https://sourcecode.berlin/2015/08/14/hannes-mehnert-mirageos-leaving-legacy-behind-a-clean-slate-approach-to-operating-systems/). Hannes Mehnert. [**Video**](https://www.youtube.com/watch?v=PTtI8hpR7hQ)
 
@@ -68,7 +72,7 @@
 
 * Immutable Distributed Infrastructure with Unikernels. Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=et80JDHL1MM)
 
-**USENIX Security: 12th August**
+**USENIX Security: 12th August** (Washington DC, USA)
 
 * [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnert and David Kaloper Meršinjak on behalf of Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
 
@@ -88,7 +92,7 @@
 
 * [A Review of the Growth of the OCaml Community](https://github.com/ocamllabs/papers/blob/master/OCaml15-Community/community-growth.md). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=L4bRNN-HEIU&index=11&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
 
-**11 Netzpolitik: 4th September**
+**11 Netzpolitik: 4th September** (Berlin, Germany)
 
 * [MirageOS: Robust Operating System Reengineering from the Grounds Up](https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/).  Hannes Mehnert [**Video**](https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html)
 
@@ -104,11 +108,11 @@
 
 * [SibylFS: Formal Specification and Oracle-Based Testing for POSIX and Real-World File Systems](http://www.tom-ridge.com/resources/2015-10-05_sibylfs_sosp_talk/sospv2.html#(1)). Tom Ridge on behalf of David Sheets, Thomas Tuerk, Andrea Giugliano, Anil Madhavapeddy and Peter Sewell.
 
-**LAMBDA World: 24th October**
+**LAMBDA World: 24th October** (Cadiz, Spain)
 
 * [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting](http://www.lambda.world/schedule/#session-12). Hannes Mehnert
 
-**CodeMesh: 3rd November**
+**CodeMesh: 3rd November** (London, UK)
 
 * [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/). Amir Chaudhry
 
