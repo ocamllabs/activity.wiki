@@ -130,10 +130,23 @@
 
 # **Papers**
 
-**ACM SIGOPS: January**
+**JFLA - January**
 
-* [Raft Refloated - Do We Have Consensus?](https://www.cl.cam.ac.uk/~ms705/pub/papers/2015-osr-raft.pdf) Heidi Howard, Malte Schwarzkopf, Anil Madhavapeddy and Jon Crowcroft.
+* [Mergeable Persistent Data Structures](http://gazagnaire.org/pub/FGM15.pdf). Benjamin Farinier, Thomas Gazagnaire and Anil Madhavapeddy. _[Published](https://hal.inria.fr/hal-01099136/document) in the 26th  Journées Francophones of Logic Languages._
 
-**arXiv: 20th January**
+**ACM SIGOPS - January**
 
-* [Personal Data: Thinking Inside the Box](http://arxiv.org/pdf/1501.04737v1.pdf). Hamed Haddadi, Heidi Howard, Amir Chaudhry, Jon Crowcroft, Anil Madhavapeddy and Richard Mortier.
+* [Raft Refloated - Do We Have Consensus?](https://www.cl.cam.ac.uk/~ms705/pub/papers/2015-osr-raft.pdf) Heidi Howard, Malte Schwarzkopf, Anil Madhavapeddy and Jon Crowcroft. _Published in the ACM SIGOPS Operating Systems Review - Special Issue on Repeatability and Sharing of Experimental Artifacts archive
+Volume 49 Issue 1, January 2015, Pages 12-21._
+
+**arXiv - January**
+
+* [Personal Data: Thinking Inside the Box](http://arxiv.org/pdf/1501.04737v1.pdf). Hamed Haddadi, Heidi Howard, Amir Chaudhry, Jon Crowcroft, Anil Madhavapeddy and Richard Mortier. _Published in Computers and Society._
+
+**USENIX NSDI - May**
+
+* [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy, Magnus Skjegstad, Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie. _Published in the Proceedings of the 12th USENIX Symposium on Networked Systems Design and Implementation._
+
+**ACM SIGPLAN - June**
+
+* [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan. _Published in the Proceedings of the ACM SIGPLAN 2015 ACM 978-1-4503-3468-6/15/06._
