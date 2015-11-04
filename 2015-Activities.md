@@ -94,11 +94,11 @@
 
 **LAMBDA World: 24th October**
 
-* [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting](http://www.lambda.world/schedule/#session-12)
+* [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting](http://www.lambda.world/schedule/#session-12). Hannes Mehnert
 
 **CodeMesh: 3rd November**
 
-* [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/)
+* [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/). Amir Chaudhry
 
 ***
 
