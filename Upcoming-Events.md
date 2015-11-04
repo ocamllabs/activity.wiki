@@ -6,7 +6,7 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **November 3-4:** Code Mesh. London. Amir: Unikernel Wrangling.
 
-**November 17:** Cambridge Tech Talk: Anyone want to talk?
+**November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
 
 **December**
 
