@@ -20,6 +20,10 @@
 
 * [Building Functional Infrastructure with MirageOS](http://decks.openmirage.org/qconlondon15). Anil Madhavapeddy.
 
+**Morgan Stanley CTO Summit: 15th March** (London)
+
+* Unikernel talks, and panel on the future of cloud computing.
+
 **USENIX NSDI: 6th May**
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
