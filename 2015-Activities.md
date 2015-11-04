@@ -58,7 +58,7 @@
 
 **USENIX Security: 12th August**
 
-* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnart on behalf of David Kaloper-Mersinjak, Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnert and David Kaloper-Mersinjak (plus Anil Madhavapeddy and Peter Sewell). [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
 
 **Aarhus: 19th August**
 
@@ -78,7 +78,7 @@
 
 **11 Netzpolitik: 4th September**
 
-* [MirageOS: Robust Operating System Reengineering from the Grounds Up][https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/].  Hannes Mehnert [**Video**](https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html)
+* [MirageOS: Robust Operating System Reengineering from the Grounds Up](https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/).  Hannes Mehnert [**Video**](https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html)
 
 **Software Circus: 10th September**
 
@@ -156,3 +156,7 @@ Volume 49 Issue 1, January 2015, Pages 12-21._
 **ACM SIGPLAN - June**
 
 * [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan. _Published in the Proceedings of the ACM SIGPLAN 2015 ACM 978-1-4503-3468-6/15/06._
+
+**USENIX SECURITY - August**
+
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). David Kaloper-Mersinjak, Hannes Mehnert, Anil Madhavapeddy, Peter Sewell _Published in the Proceedings of the 24th USENIX Security Symposium._
