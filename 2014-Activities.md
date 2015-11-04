@@ -182,6 +182,10 @@ David Sheets and Gregory Tsipenyuk
 
 * [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard.
 
+* [The OCaml Platform v1.0](https://ocaml.org/meetings/ocaml/2014/ocaml2014_7.pdf). Anil Madhavapeddy, Amir Chaudhry, Jeremie Diminio, Thomas Gazagnaire, Louis Gesbert, Thomas Leonard, David Sheets, Mark Shinwell, Leo White and Jeremy Yallop.
+
+* [Multicore Ocaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_1.pdf). Stephen Dolan, Leo White and Anil Madhavapeddy.
+
 **ACM SIGPLAN ML - September**
 
 _Papers published in the Electronic Proceedings in Theoretical Computer Science._
