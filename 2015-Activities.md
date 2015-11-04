@@ -78,7 +78,7 @@
 
 **11 Netzpolitik: 4th September**
 
-* [MirageOS: Robust Operating System Reengineering from the Grounds Up][https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/].  Hannes Mehnert [**Video**][https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html]
+* [MirageOS: Robust Operating System Reengineering from the Grounds Up][https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/].  Hannes Mehnert [**Video**](https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html)
 
 **Software Circus: 10th September**
 
