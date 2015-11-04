@@ -132,6 +132,10 @@
 
 * TODO slides. Updated Jane Street on OCaml progress, discussed multicore and modular implicits.
 
+**ARM Lunch 'n Learn: 10th June** (Cambridge)
+
+* Hannes and David presented nqsb-TLS.
+
 ***
 
 # **Meetups/Compiler Hacking**
