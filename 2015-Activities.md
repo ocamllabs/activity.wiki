@@ -152,6 +152,10 @@
 
 * [10th Compiler Hacking Session](http://ocamllabs.github.io/compiler-hacking/2015/08/20/mini-workshop.html) at the Computer Lab. Including ML and OCaml talks in the afternoon prior to hacking session in the evening.
 
+**Polyglot: 2nd September** (Vancouver)
+
+* [Local functional programming meetup](http://www.meetup.com/PolyglotVancouver/events/222208655/). Anil talked about "functional distributed programming with Irmin".
+
 ***
 
 # **Papers**
