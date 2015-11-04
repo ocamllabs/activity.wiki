@@ -203,3 +203,11 @@ _Papers published in the Electronic Proceedings in Theoretical Computer Science.
 **CL - 25th November**
 
 * [Regional Clouds: Technical Considerations](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-863.pdf). Jatinder Singh, Jean Bacon, Jon Crowcroft, Anil Madhavapeddy, Thomas Pasquier, W. Kuan Hon and Christoper Millard.
+
+**MW4NG - December**
+
+* [Moana: A Case for Redefining the Internet Service Abstraction](http://dl.acm.org/citation.cfm?id=2676735), Yan Shvartshnaider and Maxmillion Ott. _[Published](http://dl.acm.org/citation.cfm?id=2676735) in the Proceedings of the 9th Workshop on Middleware for Next Generation Internet Computing, Article No. 2._
+
+**arXiv - December**
+
+* [Kadupul: Living on the Edge with Virtual Currencies and Time-Locked Puzzles](http://arxiv.org/pdf/1412.4638.pdf). Magnus Skjegstad, Anil Madhavapeddy and Jon Crowcroft. _Published in Networking and Internet Architecture._
