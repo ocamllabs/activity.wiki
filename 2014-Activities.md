@@ -196,6 +196,10 @@ _Papers published in the Electronic Proceedings in Theoretical Computer Science.
 
 * [Type-Level Module Aliases: Independent and Equal](https://c10109cf-a-62cb3a1a-s-sites.googlegroups.com/site/mlworkshoppe/modalias.pdf?attachauth=ANoY7coqd8UY5nrJsJVvwyZVO-L9SH0gvonapPEdUfOAZBTuHrikKPxRZhORMZp0nR8-bWI6kBxr2Ykcb7m6hbvi1W_n3i78ZKrICra-3JO50nir1Mvcmvz8urtKKZt1MPGL7Z7Kf7upcXvZD-a-JU0qMNAoiVOe6G8aOJ4C5AzwFosNINshCkad3Hk9wEXhw6gnYbsu61KUcENRc7cx0dOSgbKQaRcVJw%3D%3D&attredirects=0). Jacques Garrigue and Leo White.
 
+**ACM SIGPLAN - September**
+
+* [Co-Effects: A Calculus of Context-Dependent Computation](http://delivery.acm.org/10.1145/2630000/2628160/p123-petricek.pdf?ip=62.49.66.12&id=2628160&acc=OPENTOC&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E9F04A3A78F7D3B8D&CFID=721760153&CFTOKEN=62171369&__acm__=1445947148_5893d9b1ea5f09d228a0a33f1667f040). Tomas Petricek, Dominic Orchard and Alan Mycroft. _[Published](http://dl.acm.org/citation.cfm?id=2628160) in the ICFP '14 Proceedings of the 19th ACM SIGPLAN International Conference on Functional Programming._
+
 **CL - 25th November**
 
 * [Regional Clouds: Technical Considerations](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-863.pdf). Jatinder Singh, Jean Bacon, Jon Crowcroft, Anil Madhavapeddy, Thomas Pasquier, W. Kuan Hon and Christoper Millard.
