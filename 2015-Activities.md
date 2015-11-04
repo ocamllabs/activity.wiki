@@ -4,6 +4,10 @@
 
 * [Mergeable Persistent Data Structures](http://gazagnaire.org/pub/FGM15.pdf). Benjamin Farinier, Thomas Gazagnaire and Anil Madhavapeddy.
 
+**Real World Crypto: 7th January**, London
+
+* TODO Hannes gave a lightning talk on Nqsb-TLS.
+
 **Bob Konf: 22nd January**
 
 * Keynote: [Towards Functional Operating Systems](http://decks.openmirage.org/bob15#/6). Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=DJuORegesyw)
