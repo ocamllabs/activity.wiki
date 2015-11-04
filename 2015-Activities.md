@@ -128,6 +128,10 @@
 
 * [South of England Regional Programming Seminar](http://dominic-mulligan.co.uk/?page_id=195). Organised by Ohad Kammar, Dominic Mulligan and Jeremy Yallop. 
 
+**Jane Street NYC OCaml Update: 8th May** (New York City)
+
+* TODO slides. Updated Jane Street on OCaml progress, discussed multicore and modular implicits.
+
 ***
 
 # **Meetups/Compiler Hacking**
