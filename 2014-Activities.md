@@ -82,7 +82,7 @@
 
 **CCC: 27th December**
 
-* [Trustworthy Secure Modular Operating System Engineering](http://decks.openmirage.org/31c3#/). David Kaloper and Hannes Mehnert.
+* [Trustworthy Secure Modular Operating System Engineering](http://decks.openmirage.org/31c3#/). David Kaloper and Hannes Mehnert. [**Video**](http://media.ccc.de/browse/congress/2014/31c3_-_6443_-_en_-_saal_2_-_201412271245_-_trustworthy_secure_modular_operating_system_engineering_-_hannes_-_david_kaloper.html)
 
 ***
 
