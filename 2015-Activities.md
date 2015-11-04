@@ -20,8 +20,6 @@
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
 
-* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnart on behalf of David Kaloper-Mersinjak, Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
-
 **IFIP: 26th May**
 
 * Working Group 2.8. [Immutable Distributed Infrastructure for Unikernels](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/33/slides/Anil.pdf). Anil Madhavapeddy.
@@ -46,6 +44,10 @@
 
 * [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan.
 
+**Enthusiasticon (Source Code Berlin): 20th June**
+
+* [MirageOS: Leaving Legacy Behind - A Clean-Slate Approach to Operating Systems](https://sourcecode.berlin/2015/08/14/hannes-mehnert-mirageos-leaving-legacy-behind-a-clean-slate-approach-to-operating-systems/). Hannes Mehnert. [**Video**](https://www.youtube.com/watch?v=PTtI8hpR7hQ)
+
 **PolyConf: 4th July**
 
 * [MISO: The Toolstack for Distributed Personal Clouds](https://speakerdeck.com/amirmc/unikernels). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=zi2TdMXs7Cc)
@@ -54,9 +56,9 @@
 
 * Immutable Distributed Infrastructure with Unikernels. Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=et80JDHL1MM)
 
-**Source Code: 14th August**
+**USENIX Security: 12th August**
 
-* [MirageOS: Leaving Legacy Behind - A Clean-Slate Approach to Operating Systems](https://sourcecode.berlin/2015/08/14/hannes-mehnert-mirageos-leaving-legacy-behind-a-clean-slate-approach-to-operating-systems/). Hannes Mehnert. [**Video**](https://www.youtube.com/watch?v=PTtI8hpR7hQ)
+* [Not-Quite-So-Broken TLS: Lessons in Re-engineering a Security Protocol Specification and Implementation](https://nqsb.io/nqsbtls-usenix-security15.pdf). Hannes Mehnart on behalf of David Kaloper-Mersinjak, Anil Madhavapeddy and Peter Sewell. [**Video**](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/kaloper-mersinjak)
 
 **Aarhus: 19th August**
 
@@ -73,6 +75,10 @@
 * [Effective Concurrency Through Algebraic Effects](http://kcsrk.info/papers/effects_ocaml15.pdf). Stephen Dolan, Leo White, KC Sivaramakrishnan, Jeremy Yallop and Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=jZB8CZRRuEo&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS&index=10)
 
 * [A Review of the Growth of the OCaml Community](https://github.com/ocamllabs/papers/blob/master/OCaml15-Community/community-growth.md). Amir Chaudhry. [**Video**](https://www.youtube.com/watch?v=L4bRNN-HEIU&index=11&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
+
+**11 Netzpolitik: 4th September**
+
+* [MirageOS: Robust Operating System Reengineering from the Grounds Up][https://11.netzpolitik.org/schedule/mirageos-robust-operating-system-reengineering-from-the-grounds-up/].  Hannes Mehnert [**Video**][https://media.ccc.de/browse/conferences/netzpolitik/11np/11np-13-MirageOS_Robust_Operating_System.html]
 
 **Software Circus: 10th September**
 
