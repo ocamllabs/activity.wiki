@@ -42,7 +42,7 @@
 
 * [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard. [**Slides**](https://ocaml.org/meetings/ocaml/2014/0install-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=dYRT6z0NGII&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
-* [Transport Layer Security Purely in OCaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocaml-tls-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=hJk2lQXbkNk&list=UUP9g4dLR7xt6KzCYntNqYcw)
+* [Transport Layer Security Purely in OCaml](https://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper Meršinjak. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocaml-tls-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=hJk2lQXbkNk&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
 * [The OCaml Platform v1.0](https://ocaml.org/meetings/ocaml/2014/ocaml2014_7.pdf). Anil Madhavapeddy on behalf of Amir Chaudhry, Jeremie Diminio, Thomas Gazagnaire, Louis Gesbert, Thomas Leonard, David Sheets, Mark Shinwell, Leo White and Jeremy Yallop. [**Slides**](https://ocaml.org/meetings/ocaml/2014/ocl-platform-2014-slides.pdf) / [**Video**](https://www.youtube.com/watch?v=jxhtpQ5nJHg&list=UUP9g4dLR7xt6KzCYntNqYcw)
 
@@ -82,7 +82,7 @@
 
 **CCC: 27th December**
 
-* [Trustworthy Secure Modular Operating System Engineering](http://decks.openmirage.org/31c3#/). David Kaloper and Hannes Mehnert. [**Video**](http://media.ccc.de/browse/congress/2014/31c3_-_6443_-_en_-_saal_2_-_201412271245_-_trustworthy_secure_modular_operating_system_engineering_-_hannes_-_david_kaloper.html)
+* [Trustworthy Secure Modular Operating System Engineering](http://decks.openmirage.org/31c3#/). David Kaloper Meršinjak and Hannes Mehnert. [**Video**](http://media.ccc.de/browse/congress/2014/31c3_-_6443_-_en_-_saal_2_-_201412271245_-_trustworthy_secure_modular_operating_system_engineering_-_hannes_-_david_kaloper.html)
 
 ***
 
@@ -178,7 +178,7 @@
 Anil Madhavapeddy, Richard Mortier,1 David Scott2
 David Sheets and Gregory Tsipenyuk
 
-* [Transport Layer Security purely in OCaml](http://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper Mersinjak.
+* [Transport Layer Security purely in OCaml](http://ocaml.org/meetings/ocaml/2014/ocaml2014_4.pdf). Hannes Mehnert and David Kaloper Meršinjak.
 
 * [Introduction to 0install](https://ocaml.org/meetings/ocaml/2014/ocaml2014_3.pdf). Thomas Leonard.
 
