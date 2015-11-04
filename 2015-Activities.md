@@ -94,7 +94,7 @@
 
 **LAMBDA World: 24th October**
 
-* [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting]
+* [Not-So-Broken TLS: Re-engineering TLS in a Purely Functional Setting](http://www.lambda.world/schedule/#session-12)
 
 ***
 
