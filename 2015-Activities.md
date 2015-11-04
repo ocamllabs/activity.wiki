@@ -28,7 +28,7 @@
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy and Magnus Skjegstad presented the Jitsu paper on behalf of Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie.
 
-**IFIP: 26th May**
+**IFIP WG2.8: 26th May** (Kefalonia, Greece)
 
 * Working Group 2.8. [Immutable Distributed Infrastructure for Unikernels](http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/33/slides/Anil.pdf). Anil Madhavapeddy.
 
