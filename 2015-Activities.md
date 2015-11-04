@@ -98,7 +98,7 @@
 
 **CodeMesh: 3rd November**
 
-• [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/)
+* [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/)
 
 ***
 
