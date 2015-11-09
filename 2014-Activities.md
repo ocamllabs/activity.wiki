@@ -100,15 +100,23 @@
 
 * Seminar. [Irminsule Status Report](http://decks.openmirage.org/clucn14-irminsule#/). Thomas Gazagnaire.
 
+**CL, May**
+
+* [Higher-kinded programming in ML](http://talks.cam.ac.uk/talk/index/52582). Jeremy Yallop.
+
 **SE-Radio: 30th May**
 
 * Podcast for Professional Software Developers: Episode 24. [MirageOS and OCaml](http://www.se-radio.net/2014/05/episode-204-anil-madhavapeddy-on-the-mirage-cloud-operating-system-and-the-ocaml-language/). Anil Madhavapeddy.
+
+**Nagoya University, June**
+
+Ctypes: foreign calls in your native language.  Jeremy Yallop.
 
 **CL: 26th June**
 
 * [Mirage 2.0: Less Is More](http://decks.openmirage.org/cl-mirage20). Anil Madhavapeddy.
 
-**LFCS seminar, University of Edinburgh**
+**LFCS seminar, University of Edinburgh, August**
 
 * Lightweight higher-kinded polymorphism. Jeremy Yallop.
 
