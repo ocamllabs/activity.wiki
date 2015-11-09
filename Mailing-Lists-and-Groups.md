@@ -55,7 +55,7 @@ caml-announce@inria.fr
 
 ocaml-jobs@inria.fr
 
-ocaml_beginners AT yahoogroups.com
+ocaml_beginners@yahoogroups.com
 
 
 ### **Local Meetup Groups**
