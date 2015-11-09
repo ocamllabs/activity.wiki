@@ -73,10 +73,3 @@ ocaml_beginners@yahoogroups.com
 **Europe**
 
 * [OUPS](http://www.meetup.com/ocaml-paris/) OCaml Users in Paris.
-
-ocamllabs stuff (multicore, platform, staff)
-- mirageos (mirageos-devel, minios-devel)
-- group lists (netos, netos-internal)
-- cambridge lists
-- local meetup lists for various specialist topics (BSD, LLVM, unikernels)
-- etc?
