@@ -33,7 +33,7 @@ cl-ocamllabs-announce@lists.cam.ac.uk
 
 cl-ocamllabs@lists.cam.ac.uk
 
-cl-mirage at lists.cam.ac.uk 
+cl-mirage@lists.cam.ac.uk 
 
 ocamllabs stuff (multicore, platform, staff)
 - mirageos (mirageos-devel, minios-devel)
