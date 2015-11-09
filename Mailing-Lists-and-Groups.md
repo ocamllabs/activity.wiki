@@ -1,4 +1,4 @@
-### **OCaml.org lists:** 
+### **OCaml.org lists** 
 
 opam-devel@lists.ocaml.org
 
@@ -27,7 +27,7 @@ wg-windows@lists.ocaml.org
 wg-camlp4@lists.ocaml.org
 
 
-## **OCaml Labs Lists:**
+### **OCaml Labs Lists**
 
 cl-ocamllabs-announce@lists.cam.ac.uk
 
@@ -38,7 +38,7 @@ cl-mirage@lists.cam.ac.uk
 cl-ocamllabs-staff@lists.cam.ac.uk
 
 
-## **Cambridge Computer Lab Groups:**
+### **Cambridge Computer Lab Groups**
 
 netos-internal@cl.cam.ac.uk 
 
@@ -47,7 +47,7 @@ netos@cl.cam.ac.uk
 ucam-wcl@lists.cam.ac.uk
 
 
-## **Local Meetup Groups:**
+### **Local Meetup Groups**
 
 **UK**
 
