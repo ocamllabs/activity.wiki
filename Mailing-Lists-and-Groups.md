@@ -47,7 +47,7 @@ netos@cl.cam.ac.uk
 ucam-wcl@lists.cam.ac.uk
 
 
-### ** Inria.fr Lists**
+### **Inria.fr Lists**
 
 caml-list@inria.fr
 
