@@ -10,7 +10,7 @@
 
 **FLOPS: 5th June**
 
-* [Lightweight and Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. [**Slides**](http://www.jaist.ac.jp/flops2014/yallop.pdf)
+* [Lightweight Higher Kinded Polymorphism](http://www.lpw25.net/flops2014.pdf) Jeremy Yallop and Leo White. [**Slides**](http://www.jaist.ac.jp/flops2014/yallop.pdf)
 
 **OSCON: 24th July**
 
