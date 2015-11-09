@@ -8,6 +8,8 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
 
+**November 20:** [S-REPLS](http://www.cs.mdx.ac.uk/foundations/s-repls-2/): Middlesex University
+
 **December**
 
 **January 23:** /dev/winter. Cambridge. Anil & Justin Unikernel talk. 2048 demo Mindy?
