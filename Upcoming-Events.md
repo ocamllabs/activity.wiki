@@ -12,6 +12,8 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **November 20:** [S-REPLS](http://www.cs.mdx.ac.uk/foundations/s-repls-2/): Middlesex University
 
+**November 26:** [London Unikernels Meetup](http://www.meetup.com/London-Unikernels-Meetup/): 18:30, London, Artirix Office (2nd Floor, Venture House, Glasshouse Street)
+
 **December**
 
 **January 23:** /dev/winter. Cambridge. Anil & Justin Unikernel talk. 2048 demo Mindy?
