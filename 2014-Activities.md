@@ -108,6 +108,10 @@
 
 * [Mirage 2.0: Less Is More](http://decks.openmirage.org/cl-mirage20). Anil Madhavapeddy.
 
+**LFCS seminar, University of Edinburgh**
+
+* Lightweight higher-kinded polymorphism. Jeremy Yallop.
+
 **OPW: 20th August**
 
 * [Outreach Program for Women](https://gnome.org/opw/). Summer Internships.
