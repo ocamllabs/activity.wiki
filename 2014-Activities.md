@@ -102,7 +102,7 @@
 
 **CL, May**
 
-* [Higher-kinded programming in ML](http://talks.cam.ac.uk/talk/index/52582). Jeremy Yallop.
+* [Higher-kinded programming in ML](http://talks.cam.ac.uk/talk/index/52582). Jeremy Yallop (and Leo White).
 
 **SE-Radio: 30th May**
 
@@ -110,7 +110,7 @@
 
 **Nagoya University, June**
 
-Ctypes: foreign calls in your native language.  Jeremy Yallop.
+Ctypes: foreign calls in your native language.  Jeremy Yallop (and David Sheets and Anil Madhavapeddy).
 
 **CL: 26th June**
 
@@ -118,7 +118,7 @@ Ctypes: foreign calls in your native language.  Jeremy Yallop.
 
 **LFCS seminar, University of Edinburgh, August**
 
-* Lightweight higher-kinded polymorphism. Jeremy Yallop.
+* Lightweight higher-kinded polymorphism. Jeremy Yallop (and Leo White).
 
 **OPW: 20th August**
 
