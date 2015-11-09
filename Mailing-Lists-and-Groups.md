@@ -1,6 +1,4 @@
-OCaml Labs: 
-
-
+## **OCaml.org lists:** 
 
 opam-devel@lists.ocaml.org
 
@@ -29,11 +27,41 @@ wg-windows@lists.ocaml.org
 wg-camlp4@lists.ocaml.org
 
 
+## **OCaml Labs Lists:**
+
 cl-ocamllabs-announce@lists.cam.ac.uk
 
 cl-ocamllabs@lists.cam.ac.uk
 
 cl-mirage@lists.cam.ac.uk 
+
+cl-ocamllabs-staff@lists.cam.ac.uk
+
+
+## **Cambridge Computer Lab Groups:**
+
+netos-internal@cl.cam.ac.uk 
+
+netos@cl.cam.ac.uk 
+
+ucam-wcl@lists.cam.ac.uk
+
+
+## **Local Meetup Groups:**
+
+**UK**
+
+* [S-REPLS](http://dominic-mulligan.co.uk/?page_id=148) South of England Regional Programming Language Seminar.
+
+* [London Unikernels](http://www.meetup.com/London-Unikernels-Meetup/)
+
+**Cambridge**
+
+* [Cambridge Non-Dysfunctional Programmers](http://www.meetup.com/Cambridge-NonDysFunctional-Programmers/) Functional Programming Group.
+
+**Europe**
+
+* [OUPS](http://www.meetup.com/ocaml-paris/) OCaml Users in Paris.
 
 ocamllabs stuff (multicore, platform, staff)
 - mirageos (mirageos-devel, minios-devel)
