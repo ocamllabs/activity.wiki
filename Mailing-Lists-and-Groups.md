@@ -47,6 +47,17 @@ netos@cl.cam.ac.uk
 ucam-wcl@lists.cam.ac.uk
 
 
+### ** Inria.fr Lists**
+
+caml-list@inria.fr
+
+caml-announce@inria.fr
+
+ocaml-jobs@inria.fr
+
+ocaml_beginners AT yahoogroups.com
+
+
 ### **Local Meetup Groups**
 
 **UK**
