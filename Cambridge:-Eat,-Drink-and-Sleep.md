@@ -18,16 +18,16 @@
 
 * **[Charlie's Coffee Company](http://www.charliescoffee.co/):** [Burleigh Street](https://www.google.co.uk/maps/place/Charlie's+Coffee+Company/@52.2055207,0.1312214,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e3dae6c4d:0x4567527ab1fd66fe?hl=en&hl=en). Independent, family owned cafe. The coffee is ok, but the handmade pizzas are amazing. Sandwiches, pizzas available in large and child sizes, they also do a Nutella dessert pizza - nom nom. Very child friendly. Also do delivery via [Deliveroo](https://deliveroo.co.uk/menu/cambridge/cambridge/charlie's-coffee-company). 
 
-* **[U-Sushi](http://www.u-sushi.co.uk/):** [Burleigh Street] (https://www.google.co.uk/maps/place/U-Sushi/@52.2056351,0.1310414,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e2287d08f:0xfa014f3364daf46a?hl=en&hl=en0). Freshly prepared sushi and rice dishes in a relaxed and informal restaurant. Also available for takeaway with delivery. 
+* **[U-Sushi](http://www.u-sushi.co.uk/):** [Burleigh Street](https://www.google.co.uk/maps/place/U-Sushi/@52.2056351,0.1310414,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e2287d08f:0xfa014f3364daf46a?hl=en&hl=en0). Freshly prepared sushi and rice dishes in a relaxed and informal restaurant. Also available for takeaway with delivery. 
 
-* **[Butch Annie's]():**
+* **[Butch Annie's](http://www.butchannies.com/):** [Market Street](https://www.google.co.uk/maps/place/Butch+Annies/@52.2059142,0.1176403,17z/data=!3m1!4b1!4m2!3m1!1s0x47d870bdf3026e77:0xd5ae594445c7d2c8?hl=en&hl=en). Burgers, beers and cider.
 
 
 **Take-Away/Delivery**
 
-* **[Kymmoy]():**
+* **[Kymmoy](http://www.kymmoy.co.uk/):** [Burleigh Street](https://www.google.co.uk/maps/place/Kymmoy/@52.2063931,0.1300492,16.96z/data=!4m2!3m1!1s0x47d8708e1d6f1dd1:0x2cb86eaa82fb661c?hl=en&hl=en). Family-run business heralded by the delightful Kym. Serving wok-fried noodles, soups and rice dishes. Lunch buffet and delivery in the evenings.
 
-* **[Cherrybox Pizza]():**
+* **[Cherrybox Pizza](http://cherryboxpizzaonline.com/):** [Cherry Hinton Road](https://www.google.co.uk/maps/place/Cherry+Box+Pizza/@52.187459,0.1453325,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87a80e1c5f3e9:0x1fe1b3a17c7c4293?hl=en&hl=en). Pizzas, calzone and salad.
 
 * **
 
@@ -43,14 +43,14 @@
 
 * **[196]():**
 
-* **[The Kingston Arms]():** Small but friendly local pub, serving delicious food until 9pm. Amazing sausages and mash.
+* **[The Kingston Arms](http://www.kingston-arms.co.uk/):** [Kingston Street](https://www.google.co.uk/maps/place/The+Kingston+Arms,+33+Kingston+St,+Cambridge,+Cambridgeshire+CB1+2NU/@52.200289,0.137759,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708640333959:0xff772589d1644060?hl=en&hl=en). Small but friendly local pub serving award-winning ales, delicious food and a roaring fire. Amazing sausages and mash.
 
-* **[The Cambridge Blue]():** Larger local pub with a large semi-covered beer garden. Serves food, and prides itself on serving many craft ales. Huge participant in the bi-annual beer festival.
+* **[The Cambridge Blue](http://www.the-cambridgeblue.co.uk/):** [Gwydir Street](https://www.google.co.uk/maps/place/The+Cambridge+Blue,+85-87+Gwydir+St,+Cambridge,+Cambridgeshire+CB1+2LG/@52.200289,0.137759,17z/data=!4m2!3m1!1s0x47d87088b642a1d7:0x8850c82e550c7250?hl=en&hl=en). Larger local pub with a large semi-covered beer garden. Serves food, and prides itself on serving many "Real Ales". Huge participant in the bi-annual beer festival.
 
-* **[The Blue Moon]():** Owned by the landlord of the Blue (see above). Huge seating area, large gin collection, open late on Friday and Saturday nights.
+* **[The Blue Moon](https://www.google.co.uk/maps/place/The+Blue+Moon/@52.2047942,0.1344108,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708ed6f86881:0x109809a9dc9d3140?hl=en&hl=en):** [Norfolk Street](https://www.google.co.uk/maps/place/The+Blue+Moon/@52.2047942,0.1344108,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708ed6f86881:0x109809a9dc9d3140?hl=en&hl=en). Owned by the landlord of the Blue (see above). Huge seating area, large gin collection, open late on Friday and Saturday nights.
 
-* **[The Free Press]():** Avoid using your mobile phone or incur a fine!
+* **[The Free Press](http://www.freepresspub.com/):** [Prospect Row](https://www.google.co.uk/maps/place/The+Free+Press/@52.2047563,0.128148,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87091b2290fa1:0xd745507b92a4dece?hl=en&hl=en). Century-old pub with a fireplace, good beer, food and boardgames. Avoid using your mobile phone or incur a fine!
 
-* **[The Snug]():** 2-for-1 cocktails most evenings between 7-9pm. Also serves food, mainly of the deep-fried variety.
+* **[The Snug](http://thesnugbar.co.uk/):** [East Road](https://www.google.co.uk/maps/place/The+Snug/@52.2054056,0.1317607,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e41c3dc9b:0x530cdf90ac79d33a?hl=en&hl=en). [Lensfield Road](https://www.google.co.uk/maps/place/The+Snug+Bar+Lensfield+Road/@52.1979575,0.1207568,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87098e62e4a3d:0x4a2beb19ca294a4e?hl=en&hl=en). 2-for-1 cocktails most evenings between 7-9pm. Also serves food, mainly of the deep-fried variety.
 
 ##Sleep
