@@ -2,7 +2,7 @@
 
 **Activities over the year**
 
-Within each year, activities are categorised by year and type. Feel free to add any relevant activity to the wiki directly, or email me with anything you'd like me to add: gg417@cl.cam.ac.uk
+Activities are categorised by year and type. Feel free to add any relevant activity to the wiki directly, or email me with anything you'd like me to add: gg417@cl.cam.ac.uk
 
 The categories are: 
 
