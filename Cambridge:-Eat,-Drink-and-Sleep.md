@@ -18,7 +18,7 @@
 
 * **[Charlie's Coffee Company](http://www.charliescoffee.co/):** Independent, family owned cafe. The coffee is ok, but the handmade pizzas are amazing. Sandwiches, pizzas available in large and child sizes, they also do a Nutella dessert pizza - nom nom. Very child friendly. Also do delivery via [Deliveroo](https://deliveroo.co.uk/menu/cambridge/cambridge/charlie's-coffee-company). [Burleigh Street](https://www.google.co.uk/maps/place/Charlie's+Coffee+Company/@52.2055207,0.1312214,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e3dae6c4d:0x4567527ab1fd66fe?hl=en&hl=en).
 
-* **[U-Sushi](http://www.u-sushi.co.uk/):** Freshly prepared sushi and rice dishes in a relaxed and informal restaurant. Also available for takeaway with delivery. Burleigh Street (https://www.google.co.uk/maps/place/U-Sushi/@52.2056351,0.1310414,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e2287d08f:0xfa014f3364daf46a?hl=en&hl=en0).
+* **[U-Sushi](http://www.u-sushi.co.uk/):** Freshly prepared sushi and rice dishes in a relaxed and informal restaurant. Also available for takeaway with delivery. [Burleigh Street] (https://www.google.co.uk/maps/place/U-Sushi/@52.2056351,0.1310414,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e2287d08f:0xfa014f3364daf46a?hl=en&hl=en0).
 
 * **[Butch Annie's]():**
 
