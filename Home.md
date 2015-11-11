@@ -16,4 +16,10 @@ The categories are:
 
 I'd like to know about all the things you are up to, and if you can provide links/pdfs/videos/slides etc, even better. Any outreach that is non-academic is particularly interesting - currently that sort of activity would reside in "Other talks/presentations" but that may change in the future.
 
-**Cambridge
+**Cambridge: Eat, Drink and Sleep**
+
+Please add any places you can recommend for our visitors.
+
+**Mailing Lists and Meetup Groups**
+
+All of the commonly used OCaml-related mailing lists, and local meetups - including Cambridge, London and Europe. 
