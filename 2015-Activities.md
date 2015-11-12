@@ -114,7 +114,7 @@
 
 **CodeMesh: 3rd November** (London, UK)
 
-* [Unikernels and hyper-elastic clouds](http://amirchaudhry.com/codemesh2015/). Amir Chaudhry
+* [Unikernels and hyper-elastic clouds](https://speakerdeck.com/amirmc/unikernels-and-hyper-elastic-clouds). Amir Chaudhry
 
 ***
 
