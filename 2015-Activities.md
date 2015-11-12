@@ -70,7 +70,7 @@
 
 **ECOOP: 6th July** (Prague, Czech Republic)
 
-* Immutable Distributed Infrastructure with Unikernels. Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=et80JDHL1MM)
+* [Immutable Distributed Infrastructure with Unikernels](https://drive.google.com/file/d/0BxF8GAdhXovPR3MxOWtyMFZ0MTQ/view). Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=et80JDHL1MM)
 
 **USENIX Security: 12th August** (Washington DC, USA)
 
