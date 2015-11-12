@@ -22,7 +22,7 @@
 
 **Morgan Stanley CTO Summit: 15th March** (London, UK)
 
-* Unikernel talks, and panel on the future of cloud computing.
+* TODO Unikernel talks, and panel on the future of cloud computing.
 
 **USENIX NSDI: 6th May** (Oakland, California, USA)
 
