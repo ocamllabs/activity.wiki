@@ -2,14 +2,6 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 ***
 
-**October 28-30:** Splash! Pittsburgh.
-
-**November 3-4:** Code Mesh. London. Amir: Unikernel Wrangling.
-
-**November 10:** [OUPS](http://www.meetup.com/ocaml-paris/)
-
-**November 12:** KAIST Visit - Computer Lab
-
 **November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
 
 **November 20:** [S-REPLS](http://www.cs.mdx.ac.uk/foundations/s-repls-2/): Middlesex University
