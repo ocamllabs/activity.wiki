@@ -1,6 +1,6 @@
 Please add any upcoming events here, and then we can add them to the activities pages once they've happened.
 
-**[OCL Events Calendar](082n6fhlqb66kruso636njitko@group.calendar.google.com)**
+**[OCL Events Calendar]**
 
 ***
 
