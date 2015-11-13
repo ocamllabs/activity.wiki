@@ -1,6 +1,6 @@
 Please add any upcoming events here, and then we can add them to the activities pages once they've happened.
 
-**[OCL Events Calendar]**
+**[OCL Events Calendar](https://calendar.google.com/calendar/b/1/embed?src=082n6fhlqb66kruso636njitko@group.calendar.google.com&ctz=Europe/London)**
 
 ***
 
