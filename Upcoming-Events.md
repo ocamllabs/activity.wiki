@@ -2,8 +2,6 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **[OCL Events Calendar](https://calendar.google.com/calendar/b/1/embed?src=082n6fhlqb66kruso636njitko@group.calendar.google.com&ctz=Europe/London)**
 
-<iframe src="https://calendar.google.com/calendar/embed?src=082n6fhlqb66kruso636njitko%40group.calendar.google.com&ctz=Europe/London" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-
 ***
 
 **November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
@@ -12,9 +10,9 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **November 26:** [London Unikernels Meetup](http://www.meetup.com/London-Unikernels-Meetup/): 18:30, London, Artirix Office (2nd Floor, Venture House, Glasshouse Street)
 
-**November 26:** Compiler Hacking Session - TBC
+**November 30:** Compiler Hacking Session - 6pm-11pm @ Outer Parlour, Pembroke College.
 
-**December**
+**December 3:** SRG Christmas Lunch 2pm-onwards @ Murray Edwards College.
 
 **January 23:** /dev/winter. Cambridge. Anil & Justin Unikernel talk. 2048 demo Mindy?
 
