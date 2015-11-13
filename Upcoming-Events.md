@@ -2,6 +2,8 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **[OCL Events Calendar](https://calendar.google.com/calendar/b/1/embed?src=082n6fhlqb66kruso636njitko@group.calendar.google.com&ctz=Europe/London)**
 
+(Calendar ID: 082n6fhlqb66kruso636njitko@group.calendar.google.com)
+
 ***
 
 **November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
