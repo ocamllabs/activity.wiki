@@ -8,7 +8,7 @@ You will need the following forms:
 
 ##Booking Rooms
 
-Some colleges at Cambridge use C.A.S.C as a Room Management System (private, not used by all colleges). If you don't have a Rooms Management Systems Account, then you will need to either contact the Events Manager at that particular college, or find a contact from this [list](https://app.casc.cam.ac.uk/rms_live/public/errorpage.aspx).
+Some colleges at Cambridge use C.A.S.C as a Room Management System (private, not used by all colleges). If you don't have a Rooms Management Systems Account (RMS), then you will need to either contact the Events Manager at that particular college, or find a contact from this [list](https://app.casc.cam.ac.uk/rms_live/public/errorpage.aspx).
 
 ##Pembroke College
 
