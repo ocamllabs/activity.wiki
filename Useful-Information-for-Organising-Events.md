@@ -19,10 +19,12 @@ Some colleges at Cambridge use C.A.S.C as a Room Management System (private, not
 
 You will need to fill out this form: 
 
-**[External University Events Submission Form](https://www.dropbox.com/s/yaqcq4ig8kwcjj3/EXTERNAL%20UNIVERSITY%20EVENTS%20SUBMISSION%20FORM%20version%207.5.xlsx?dl=0)** Which allows you to specify the room you'd like to hire, and detail your catering preferences.
+**[External University Events Submission Form](https://www.dropbox.com/s/yaqcq4ig8kwcjj3/EXTERNAL%20UNIVERSITY%20EVENTS%20SUBMISSION%20FORM%20version%207.5.xlsx?dl=0)** which allows you to specify the room you'd like to hire, and detail your catering preferences.
 
 See [menus](http://www.pem.cam.ac.uk/conferences-catering/) for options in each term.
 
 Variety of [rooms](http://www.pem.cam.ac.uk/conferences-catering/facilities/) to hire. 
+
+**Note:** Pembroke is very busy hosting the IP Summer School in September, and is generally busy with internal events from Mid-September -> start of Michaelmas Term.
 
 * WiFi access for visitors: SSID “PEM-Visitor”. Tickets need to be obtained prior to the event, or from the Porter's Lodge if not received in advance. PEM-Visitor is a standard WPA/WPA2 PSK service that redirects http (not https) from unrecognised MAC addresses to a login page which requires a 'Lapwing/UIS wireless' username and password (provided on the access ticket).
