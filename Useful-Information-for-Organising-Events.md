@@ -11,6 +11,7 @@ Some colleges at Cambridge use C.A.S.C as a Room Management System (private, not
 * IT Manager: Alan Rogers - alan.rogers@pem.cam.ac.uk - 01223 766439 
 * Conferences & Events: Ken Smith - ken.smith@pem.cam.ac.uk - 01223 338157
 * Catering: catering@pem.cam.ac.uk
+* College Butler: Savino Cafagna - savino.cafagna@pem.cam.ac.uk - 01223 766437
 
 **Rooms for hire**
 
