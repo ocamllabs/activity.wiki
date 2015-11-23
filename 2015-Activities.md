@@ -197,7 +197,7 @@
 
 **S-RELPS 2: 20th November** (Middlesex, UK)
 
-* [South of England Regional Programming Seminar](http://www.cs.mdx.ac.uk/foundations/s-repls-2/)
+* [South of England Regional Programming Seminar](http://www.cs.mdx.ac.uk/foundations/s-repls-2/). Organised by Jaap Boender, Raja Nagarajan and Andrei Popescu.
 
 **London Unikernels Meetup: 26th November** (London, UK)
 
