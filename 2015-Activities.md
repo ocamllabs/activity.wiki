@@ -120,6 +120,10 @@
 
 * [Reaching Reliable Agreement in an Unreliable World](http://techtalks.event.cam.ac.uk/talks#heidihoward). Heidi Howard. [**Slides**](http://techtalks.event.cam.ac.uk/downloads/reaching-reliable-agreement)
 
+**DockerCon EU Cool Hack: 23rd November** (Barcelona, Spain)
+
+* [Unikernels, Meet Docker](http://unikernel.org/blog/2015/unikernels-meet-docker/): a cool hack that combined unikernels with Docker in order to ease management and deployment.  Amir, Anil, Jeremy, Jeremy, Martin, Mindy.  
+
 ***
 
 # **Other talks/presentations**
