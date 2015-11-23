@@ -158,6 +158,12 @@
 
 * Networks. Prof. Jon Crowcroft
 
+**OCaml Developer's meeting: 18th November** (Paris, France)
+
+* Multicore OCaml Update, KC Sivaramakrishnan. [**Slides**](https://www.dropbox.com/s/6kwtxhn366jhjkz/Multicore%20OCaml%20updates.pdf?dl=0)  
+
+
+
 ***
 
 # **Meetups/Compiler Hacking**
