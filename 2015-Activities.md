@@ -116,6 +116,10 @@
 
 * [Unikernels and hyper-elastic clouds](https://speakerdeck.com/amirmc/unikernels-and-hyper-elastic-clouds). Amir Chaudhry
 
+**Cambridge TechTalks: 17th November** (Cambridge, UK)
+
+* [Reaching Reliable Agreement in an Unreliable World](http://techtalks.event.cam.ac.uk/talks#heidihoward). Heidi Howard. [**Slides**](http://techtalks.event.cam.ac.uk/downloads/reaching-reliable-agreement)
+
 ***
 
 # **Other talks/presentations**
