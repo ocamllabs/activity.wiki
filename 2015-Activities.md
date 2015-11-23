@@ -134,11 +134,7 @@
 
 **TU Darmstadt: 18th March** (Germany)
 
-* Seminar for students. [State of the Mirage](http://decks.openmirage.org/darmstadt-seminar). Jon Crowcroft.
-
-**S-RELPS: 30th April** (Middlesex, UK)
-
-* [South of England Regional Programming Seminar](http://dominic-mulligan.co.uk/?page_id=195). Organised by Ohad Kammar, Dominic Mulligan and Jeremy Yallop. 
+* Seminar for students. [State of the Mirage](http://decks.openmirage.org/darmstadt-seminar). Jon Crowcroft. 
 
 **Jane Street NYC OCaml Update: 8th May** (New York, USA)
 
@@ -178,6 +174,10 @@
 **OCL: 5th February** (Cambridge, UK)
 
 * 9th Compiler Hacking Session at the Computer Lab. Talk from Oleg Kiselyov: [Generating Code with Polymorphic Let](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html).
+
+**S-RELPS: 30th April** (Middlesex, UK)
+
+* [South of England Regional Programming Seminar](http://dominic-mulligan.co.uk/?page_id=195). Organised by Ohad Kammar, Dominic Mulligan and Jeremy Yallop.
 
 **OCL: 28th August** (Cambridge, UK)
 
