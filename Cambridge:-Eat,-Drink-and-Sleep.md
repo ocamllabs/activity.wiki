@@ -54,3 +54,11 @@
 * **[The Snug](http://thesnugbar.co.uk/):** [East Road](https://www.google.co.uk/maps/place/The+Snug/@52.2054056,0.1317607,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e41c3dc9b:0x530cdf90ac79d33a?hl=en&hl=en). [Lensfield Road](https://www.google.co.uk/maps/place/The+Snug+Bar+Lensfield+Road/@52.1979575,0.1207568,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87098e62e4a3d:0x4a2beb19ca294a4e?hl=en&hl=en). 2-for-1 cocktails most evenings between 7-9pm. Also serves food, mainly of the deep-fried variety.
 
 ##Sleep
+
+There are three main places to look for accommodation in Cam.
+
+Brett Ward notice board: http://www.brettward.co.uk/canb/ — This is a site where landlords/flatshares list what they have available. 
+
+University accommodation service: http://www.accommodation.cam.ac.uk — Probably still restricted to people 'connected to the University' but anyone you have any trouble registering, email the OCL list.
+
+Agencies: http://www.zoopla.co.uk — Most agencies put their places up on Zoopla so this is probably worth looking at. You can also find the agencies websites directly and look through those (google for the agency names that zoopla displays).
