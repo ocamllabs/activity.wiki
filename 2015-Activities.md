@@ -195,6 +195,10 @@
 
 * OCaml User Meeting in Paris.
 
+**S-RELPS 2: 20th November** (Middlesex, UK)
+
+* [South of England Regional Programming Seminar](http://www.cs.mdx.ac.uk/foundations/s-repls-2/)
+
 **London Unikernels Meetup: 26th November** (London, UK)
 
 * Anil or Mindy are doing a demonstration of MirageOS at the first [unikernels meetup](http://www.meetup.com/London-Unikernels-Meetup/events/226349760/).
