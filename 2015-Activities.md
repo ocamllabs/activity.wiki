@@ -179,7 +179,7 @@
 
 * 9th Compiler Hacking Session at the Computer Lab. Talk from Oleg Kiselyov: [Generating Code with Polymorphic Let](http://ocamllabs.github.io/compiler-hacking/2015/02/05/back-in-the-lab.html).
 
-**S-RELPS: 30th April** (Middlesex, UK)
+**S-REPLS: 30th April** (Middlesex, UK)
 
 * [South of England Regional Programming Seminar](http://dominic-mulligan.co.uk/?page_id=195). Organised by Ohad Kammar, Dominic Mulligan and Jeremy Yallop.
 
@@ -195,7 +195,7 @@
 
 * OCaml User Meeting in Paris.
 
-**S-RELPS 2: 20th November** (Middlesex, UK)
+**S-REPLS 2: 20th November** (Middlesex, UK)
 
 * [South of England Regional Programming Seminar](http://www.cs.mdx.ac.uk/foundations/s-repls-2/). Organised by Jaap Boender, Raja Nagarajan and Andrei Popescu.
 
