@@ -1,0 +1,19 @@
+##30th November - Pembroke College
+
+It's time for the eleventh Cambridge OCaml compiler-hacking session! This time we're heading to central Cambridge, to enjoy all that Pembroke College has to offer. 
+
+If you're planning to come along, it'd be helpful if you could indicate interest via Doodle and sign up to the mailing list to receive updates:
+
+_Where_: Outer Parlour, [Pembroke College](https://www.google.co.uk/maps/place/Pembroke+College/@52.2018741,0.1177328,17z/data=!3m1!4b1!4m2!3m1!1s0x47d870a2a3162b45:0x178705666a5d2498), Cambridge CB2 1RF. Head through the entrance on Trumpington Street, and we'll be there at the Porter's Lodge to direct you.
+
+_When_: 6pm, Monday 30th November
+
+_Who_: anyone interested in improving OCaml. Knowledge of OCaml programming will obviously be helpful, but prior experience of working on OCaml internals isn't necessary.
+
+_What_: fixing bugs, implementing new features, learning about OCaml internals
+
+_Wiki_: https://github.com/ocamllabs/compiler-hacking/wiki
+
+We're defining "compiler" pretty broadly, to include anything that's part of the standard distribution, which means at least the standard library, runtime, tools (ocamldep, ocamllex, ocamlyacc, etc.), camlp4, ocamlbuild, the documentation, and the compiler itself. We'll have suggestions for mini-projects for various levels of experience, but feel free to come along and work on whatever you fancy.
+
+Drinks and finger buffet will be provided. 
