@@ -80,7 +80,7 @@
 
 * [Personal Data: Thinking Inside the Box](https://github.com/ocamllabs/papers/blob/master/Aarhus15/arxiv-1501.04737v1.pdf). Richard Mortier.
 
-**OCaml 2015: 4th September** (Vancouver, Canada)
+**OCaml 2015/ICFP: 4th September** (Vancouver, Canada)
 
 * [Persistent Networking with Irmin and MirageOS](http://decks.openmirage.org/ocaml15-irminnet). Mindy Preston, on behalf of Maghus Skjegstad, Thomas Gazagnaire, Richard Mortier and Anil Madhavapeddy. [**Video**](https://www.youtube.com/watch?v=nUJYGFJDVVo&index=12&list=PLnqUlCo055hU46uoONmhYGUbYAK27Y6rS)
 
