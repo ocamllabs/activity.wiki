@@ -162,6 +162,9 @@
 
 * Multicore OCaml Update, KC Sivaramakrishnan. [**Slides**](https://www.dropbox.com/s/6kwtxhn366jhjkz/Multicore%20OCaml%20updates.pdf?dl=0)  
 
+**OCaml Consortium meeting: 18th November** (Paris, France)
+
+* OCaml: State of the Platform (November, 2015), KC Sivaramakrishnan [**Slides**](https://www.dropbox.com/s/zkp3rka46rk1jsc/ocl-platform-2015.pdf?dl=0)   
 
 
 ***
