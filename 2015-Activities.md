@@ -144,6 +144,10 @@
 
 * Hannes and David presented nqsb-TLS.
 
+**Darwin College Sciences Group** (Cambridge, UK)
+
+* Silence is Golden: Controlling Communication and Coordination in Distributed Databases. KC Sivaramakrishnan. [**Slides**](https://www.dropbox.com/s/63iknus1bcqli3p/Quelea_Darwin.pptx?dl=0)
+
 **KAIST visit to Computer Lab: 12th November** (Cambridge, UK)
 
 * The Mirage of Usable Infrastructure. Dr. Richard Mortier.
