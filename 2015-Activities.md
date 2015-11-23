@@ -195,7 +195,7 @@ Volume 49 Issue 1, January 2015, Pages 12-21._
 
 * [Jitsu: Just-In-Time Summoning of Unikernels](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-madhavapeddy.pdf). Anil Madhavapeddy, Magnus Skjegstad, Thomas Leonard, Thomas Gazagnaire, David Sheets, Dave Scott, Richard Mortier, Amir Chaudhry, Balraj Singh, Jon Ludlam, Jon Crowcroft and Ian Leslie. _Published in the Proceedings of the 12th USENIX Symposium on Networked Systems Design and Implementation._
 
-**ACM SIGPLAN - June**
+**ACM SIGPLAN PLDI - June**
 
 * [Declarative Programming over Eventually Consistent Data Stores](http://kcsrk.info/papers/quelea_pldi15.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan. _Published in the Proceedings of the ACM SIGPLAN 2015 ACM 978-1-4503-3468-6/15/06._
 
