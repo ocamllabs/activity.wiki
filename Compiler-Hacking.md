@@ -2,7 +2,7 @@
 
 It's time for the eleventh Cambridge OCaml compiler-hacking session! This time we're heading to central Cambridge, to enjoy all that Pembroke College has to offer. 
 
-If you're planning to come along, it'd be helpful if you could indicate interest [via Doodle](http://doodle.com/poll/r5u7gzk5qqbq52u4) and sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive updates:
+If you're planning to come along, it'd be helpful if you could *indicate interest [via Doodle](http://doodle.com/poll/r5u7gzk5qqbq52u4)* and sign up to the [mailing list](http://lists.ocaml.org/listinfo/cam-compiler-hacking) to receive updates:
 
 _**Where**_: Outer Parlour, [Pembroke College](https://www.google.co.uk/maps/place/Pembroke+College/@52.2018741,0.1177328,17z/data=!3m1!4b1!4m2!3m1!1s0x47d870a2a3162b45:0x178705666a5d2498), Cambridge CB2 1RF. Head through the entrance on Trumpington Street, and we'll be there at the Porter's Lodge to direct you.
 
