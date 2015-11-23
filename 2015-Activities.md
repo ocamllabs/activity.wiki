@@ -188,6 +188,10 @@
 
 * OCaml User Meeting in Paris.
 
+**London Unikernels Meetup: 26th November** (London, UK)
+
+* Anil or Mindy are doing a demonstration of MirageOS at the first [unikernels meetup](http://www.meetup.com/London-Unikernels-Meetup/events/226349760/).
+
 ***
 
 # **Papers**
