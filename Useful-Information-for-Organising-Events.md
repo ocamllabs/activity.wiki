@@ -29,3 +29,10 @@ Variety of [rooms](http://www.pem.cam.ac.uk/conferences-catering/facilities/) to
 **Note:** Pembroke is very busy hosting the IP Summer School in September, and is generally busy with internal events from Mid-September -> start of Michaelmas Term.
 
 * WiFi access for visitors: SSID “PEM-Visitor”. Tickets need to be obtained prior to the event, or from the Porter's Lodge if not received in advance. PEM-Visitor is a standard WPA/WPA2 PSK service that redirects http (not https) from unrecognised MAC addresses to a login page which requires a 'Lapwing/UIS wireless' username and password (provided on the access ticket).
+
+
+##Robinson College
+
+* Conference Office: Mel is very helpful 01223 332 859 - conference@robinson.cam.ac.uk 
+
+Variety of rooms available for hire, as well as single occupancy en-suite bedrooms. Have 24 hour and 8 hour [delegates packages](http://www.robinson.cam.ac.uk/conferences/availability-and-charges/charges) which are very competitively priced. 24 hour package is £118 + VAT per person (includes all food, snacks, accommodation and room hire).
