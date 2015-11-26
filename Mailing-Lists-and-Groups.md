@@ -57,6 +57,9 @@ ocaml-jobs@inria.fr
 
 ocaml_beginners@yahoogroups.com
 
+### **Other**
+
+mirageos-devel@lists.xenproject.org.
 
 ### **Local Meetup Groups**
 
