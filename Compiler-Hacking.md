@@ -28,7 +28,7 @@ What a success!! We were all able to enjoy the beauty and history of Pembroke Co
 
 * Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos.
 
-* Gemma Gordon pitched in by submitting her first PR to ocaml.org from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
+* Gemma Gordon pitched in by submitting her first PR to [ocaml.org](http://ocaml.org/) from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
 
 **Intermediate/Advanced**
 
