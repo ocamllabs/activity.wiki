@@ -20,19 +20,22 @@ Drinks and finger buffet will be provided.
 
 ---
 
-#Write Up
+##Write Up
 
 What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :)
 
-**Beginners**
+#Beginners
 
 * Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos.
+
 * Gemma Gordon pitched in by submitting her first PR to ocaml.org from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
 
-**Intermediate/Advanced**
+#Intermediate/Advanced
 
-* flambda bugs and wider testing. OPAM switch added.
+* flambda bugs and wider testing.
+
 * Attempting to type algebraic effects.
+
 * OPAM security signing  infra
 
 * Jeremy Yallop worked hard on flambda and contributed the following:
