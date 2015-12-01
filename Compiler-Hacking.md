@@ -17,3 +17,7 @@ _**Wiki**_: https://github.com/ocamllabs/compiler-hacking/wiki
 We're defining "compiler" pretty broadly, to include anything that's part of the standard distribution, which means at least the standard library, runtime, tools (ocamldep, ocamllex, ocamlyacc, etc.), camlp4, ocamlbuild, the documentation, and the compiler itself. We'll have suggestions for mini-projects for various levels of experience, but feel free to come along and work on whatever you fancy.
 
 Drinks and finger buffet will be provided. 
+
+-------------
+
+
