@@ -18,6 +18,39 @@ We're defining "compiler" pretty broadly, to include anything that's part of the
 
 Drinks and finger buffet will be provided. 
 
--------------
+---
 
+#Write Up
+
+What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :)
+
+**Beginners**
+
+* Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos.
+* Gemma Gordon pitched in by submitting her first PR to ocaml.org from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
+
+**Intermediate/Advanced**
+
+* flambda bugs and wider testing. OPAM switch added.
+* Attempting to type algebraic effects.
+* OPAM security signing  infra
+
+* Jeremy Yallop worked hard on flambda and contributed the following:
+- [flambda] opam switch:
+  https://github.com/ocaml/opam-repository/pull/5208
+  https://github.com/ocaml/opam-repository/pull/5209
+
+- [flambda] Irmin tests' compilation never complete
+  https://github.com/OCamlPro/flambda-task-force/issues/95
+
+- [flambda] compilation of irmin-skeleton is ~25% slower
+   https://github.com/OCamlPro/flambda-task-force/issues/96
+
+- [flambda] Compilation does not terminate (#97)
+   https://github.com/OCamlPro/flambda-task-force/issues/97
+
+- [flambda] slow compilation of tsdl
+   https://github.com/OCamlPro/flambda-task-force/issues/98
+
+* David Sheets was working on refactoring the OCaml source pprint to eliminate objects/classes. We think it was compiling before he left...
 
