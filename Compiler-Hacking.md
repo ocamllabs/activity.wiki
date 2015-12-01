@@ -54,6 +54,8 @@ What a success!! We were all able to enjoy the beauty and history of Pembroke Co
 
 **OPAM security signing infra**
 
+* Hannes continued some testing and patches for a signed repository library, to-be-integrated into opam.  This is in sort-of alpha-stage, early testers, comments and feedback welcome (still needs test cases and proper library documentation) at https://github.com/hannesm/conex
+
 **Misc**
 
 * David Sheets was working on refactoring the OCaml source pprint to eliminate objects/classes. We think it was compiling before he left...
