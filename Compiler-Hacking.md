@@ -22,7 +22,7 @@ Drinks and finger buffet will be provided.
 
 ##Write Up
 
-What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :)
+What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :) 
 
 **Beginners**
 
@@ -55,3 +55,5 @@ What a success!! We were all able to enjoy the beauty and history of Pembroke Co
 **OPAM security signing infra**
 
 * David Sheets was working on refactoring the OCaml source pprint to eliminate objects/classes. We think it was compiling before he left...
+
+* Armael got to work on improving the performance of record functional update.
