@@ -203,6 +203,10 @@
 
 * Anil or Mindy are doing a demonstration of MirageOS at the first [unikernels meetup](http://www.meetup.com/London-Unikernels-Meetup/events/226349760/).
 
+**OCL: 30th November** (Cambridge, UK)
+
+* [Eleventh Compiler Hacking Session](http://ocamllabs.github.io/compiler-hacking/2015/11/24/compiler-hacking-at-pembroke.html) at the Outer Parlour, Pembroke College.
+
 ***
 
 # **Papers**
