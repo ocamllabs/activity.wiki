@@ -24,9 +24,11 @@ Drinks and finger buffet will be provided.
 
 What a success!! We were all able to enjoy the beauty and history of Pembroke College whilst working hard on the compiler. Rest assured - all of those extra cheese scones went to a good home at Jimmy's Shelter :) 
 
+We had a range of abilities and familiarity with OCaml this time, and it was a great collaborative group atmosphere. 
+
 **Beginners**
 
-* Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos.
+* Thomas Haggett was finally enticed to the dark side that is OCaml, and contributed support for SmartOS/Illumos. He is by no means a beginner, but new to OCaml.
 
 * Gemma Gordon pitched in by submitting her first PR to [ocaml.org](http://ocaml.org/) from scratch. Assistance was certainly required (!) but we did come across some holes in the onboarding documentation that could be addressed.
 
