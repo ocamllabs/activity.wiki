@@ -59,6 +59,12 @@
 
 * **[The Railway Lodge](http://www.cambridge-guesthouse-accommodation.co.uk/):** [Tenison Road](https://www.google.co.uk/maps/place/Railway+Lodge+Guest+House/@52.196015,0.1346313,15z/data=!4m2!3m1!1s0x0:0x58c863a1aea638e5?sa=X&ved=0ahUKEwjGrNfLm9vJAhVHWhQKHajfA10Q_BIIcTAK). 2 minute walk from the train station. £65 per room per night, breakfast included, served between 7:15am-9am. Call 01223 467688 to book with Anthony King.
 
+**Self-Catering**
+
+* **[Homerton House](https://www.booking.com/hotel/gb/homerton-house-apartments.en-gb.html?label=gen173bo-17CAQoggJCH3NlYXJjaF9ob21lcnRvbiBob3VzZSBjYW1icmlkZ2VIM1gDaFCIAQGYAS64AQTIAQTYAQHoAQH4AQOSAgF5mAIC;sid=96d156c7994d3b8948ab233ffac27166;dcid=4;ac_suggestion_list_length=1;class_interval=1;csflt=%7B%7D;group_adults=2;label_click=undef;offset=0;offset_unavail=1;review_score_group=empty;room1=A%2CA;sb_price_type=total;score_min=0;si=ai%2Cco%2Cci%2Cre%2Cdi;ss=homerton+house+cambridge;ss_raw=homerton+house;ssb=empty;srpos=1;origin=search):** [Cherry Hinton Road](https://www.google.co.uk/maps/place/Homerton+House,+Homerton+St,+Cambridge,+Cambridgeshire+CB2+8NZ/@52.1889589,0.1329915,16.62z/data=!4m2!3m1!1s0x47d87a78568cd957:0x36d4dc22c8274066). 4 fully furnished apartments.£80-110 per night depending on dates.
+
+* **[Ruth Bagnall Court](http://www.booking.com/hotel/gb/ruth-bagnall-court.en-gb.html?label=gen173nr-17CAEoggJCAlhYSDNiBW5vcmVmaM0BiAEBmAExuAEEyAEE2AEB6AEB-AEC;sid=96d156c7994d3b8948ab233ffac27166;dcid=1;group_adults=2&room1=A%2CA&sb_price_type=total&srfid=e536a2a70a5ef45d1cf76e99cfcd90751605f11bX1&type=total&ucfs=1&):** [Coleridge Road](https://www.google.co.uk/maps/place/Ruth+Bagnall+Court/@52.1966357,0.1463005,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8707c2667a937:0x3cf0654867d18728). Self catering studio apartment. £100 ish per night.
+
 There are three main places to look for accommodation in Cam.
 
 Brett Ward notice board: http://www.brettward.co.uk/canb/ — This is a site where landlords/flatshares list what they have available. 
