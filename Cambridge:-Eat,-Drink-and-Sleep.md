@@ -55,7 +55,7 @@
 
 ##Sleep
 
-**B&B's**
+**B&B**
 
 * **[The Railway Lodge](http://www.cambridge-guesthouse-accommodation.co.uk/):** [Tenison Road](https://www.google.co.uk/maps/place/Railway+Lodge+Guest+House/@52.196015,0.1346313,15z/data=!4m2!3m1!1s0x0:0x58c863a1aea638e5?sa=X&ved=0ahUKEwjGrNfLm9vJAhVHWhQKHajfA10Q_BIIcTAK). 2 minute walk from the train station. £65 per room per night, breakfast included, served between 7:15am-9am. Call 01223 467688 to book with Anthony King.
 
