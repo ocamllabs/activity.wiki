@@ -6,27 +6,27 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 ***
 
-**November 17:** Cambridge Tech Talk: Heidi planning a talk - yay :)
+**January 18:** PEPM. Florida. *Jeremy presenting.*
 
-**November 20:** [S-REPLS](http://www.cs.mdx.ac.uk/foundations/s-repls-2/): Middlesex University
+**January 22:** CIF at SCALE 14X. Pasadena. *Mort, Amir and Anil.*
 
-**November 26:** [London Unikernels Meetup](http://www.meetup.com/London-Unikernels-Meetup/): 18:30, London, Artirix Office (2nd Floor, Venture House, Glasshouse Street)
-
-**November 30:** Compiler Hacking Session - 6pm-11pm @ Outer Parlour, Pembroke College.
-
-**December 3:** SRG Christmas Lunch 2pm-onwards @ Murray Edwards College.
-
-**January 23:** /dev/winter. Cambridge. Anil & Justin Unikernel talk. 2048 demo Mindy?
+**January 23:** /dev/winter. Cambridge. *Matt Gray and Mindy presenting.*
 
 **January 27-30:** JFLA. Nr Brittany.
 
+**January 28:** FB Tech Talk. SF. *Anil, Mort, KC, Jeremy and Stephen Dolan.*
+
 **January 30-31:** FOSDEM. Brussels.
 
-**February 19:** BOBKonf. Berlin.
+**February 4-5:** Compose. NY. *Mindy presenting.*
 
-**February 21-24:** NDSS. San Diego. Bano - talk and paper.
+**February 9:** Functional Programmers Meetup. Facebook London.
 
-**March 7-9:** QCon London. 
+**February 19:** BOBKonf. Berlin. *Hannes presenting.*
+
+**February 21-24:** NDSS. San Diego. *Bano presenting.*
+
+**March 7-9:** QCon London. *Heidi, Anil presenting*
 
 **March 16-18:** USENIX NSDI & Open Net Summit. California.
 
