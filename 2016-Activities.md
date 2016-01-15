@@ -8,7 +8,7 @@
 
 **UCL Security Group Presentation: 14th January** (London, UK)
 
-*MirageOS. Anil Madhavapeddy.
+* MirageOS. Anil Madhavapeddy.
 
 # **Meetups/Compiler Hacking**
 
