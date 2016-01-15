@@ -32,6 +32,8 @@ Please add any upcoming events here, and then we can add them to the activities 
 
 **March 7-9:** QCon London. *Heidi, Anil presenting*
 
+**March 11-16:** [MirageOS hackathon](http://marrakech2016.mirage.io) in Marrakech, Morocco
+
 **March 16-18:** USENIX NSDI & Open Net Summit. California.
 
 ---
