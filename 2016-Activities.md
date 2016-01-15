@@ -6,7 +6,7 @@
 
 # **Other talks/presentations**
 
-** UCL Security Group Presentation: 14th January** (London, UK)
+**UCL Security Group Presentation: 14th January** (London, UK)
 
 *MirageOS. Anil Madhavapeddy.
 
