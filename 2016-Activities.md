@@ -12,7 +12,7 @@
 
 # **Meetups/Compiler Hacking**
 
-**MirageOS Hackathon: 11th-16th March (http://marrakech2016.mirage.io)**
+* MirageOS Hackathon: 11th-16th March (http://marrakech2016.mirage.io)
 
 # **Papers**
 
