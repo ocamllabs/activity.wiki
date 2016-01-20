@@ -16,4 +16,4 @@
 
 # **Papers**
 
-* [Staging Generic Programming](https://yallop.github.io/metaocaml-syb/staging-generic-programming.pdf). Jeremy Yallop, David Sheets and Anil Madhavapeddy. *To be [published](http://www.journals.elsevier.com/science-of-computer-programming/) in Science of Computer Programming: Methods of Software Design, Techniques and Applications*
+* [Staging Generic Programming](https://yallop.github.io/metaocaml-syb/staging-generic-programming.pdf). Jeremy Yallop. *To be published in PEPM 2016 Proceedings of the 2016 ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation 
