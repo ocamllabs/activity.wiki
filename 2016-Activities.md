@@ -4,7 +4,7 @@
 
 * Staging Generic Programming. Jeremy Yallop.
 
-** [FLOPS](http://www.info.kochi-tech.ac.jp/FLOPS2016/): 4th-6th March** (Kochi, Japan)
+**[FLOPS](http://www.info.kochi-tech.ac.jp/FLOPS2016/): 4th-6th March** (Kochi, Japan)
 
 * Declarative foreign function binding through generic programming. Jeremy Yallop, David Sheets and Anil Madhavapeddy
 
