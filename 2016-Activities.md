@@ -20,7 +20,7 @@
 
 * Unikernels. Anil Madhavapeddy.
 
-* MirageOS Hackathon: 11th-16th March (http://marrakech2016.mirage.io)
+**[MirageOS Hackathon](http://marrakech2016.mirage.io): 11th-16th March** (Marrakech, Morocco) 
 
 # **Papers**
 
