@@ -1,6 +1,6 @@
 # **Conferences**
 
-**PEPM: 19th February** (Florida, USA)
+**[PEPM](http://conf.researchr.org/track/POPL-2016/pepm-2016-main): 19th February** (Florida, USA)
 
 * Staging Generic Programming. Jeremy Yallop.
 
@@ -12,9 +12,13 @@
 
 **UCL Security Group Presentation: 14th January** (London, UK)
 
-* MirageOS. Anil Madhavapeddy.
+* MirageOS and Unikernels. Anil Madhavapeddy.
 
 # **Meetups/Compiler Hacking**
+
+**[LNETM](http://www.meetup.com/ln-enterprise-tech/messages/boards/thread/49482795): 18th January** (London, UK)
+
+* Unikernels. Anil Madhavapeddy.
 
 * MirageOS Hackathon: 11th-16th March (http://marrakech2016.mirage.io)
 
