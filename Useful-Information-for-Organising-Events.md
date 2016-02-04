@@ -16,7 +16,7 @@ Some colleges at Cambridge use C.A.S.C as a Room Management System (private, not
 **Rooms for hire**
 
 * Outer Parlour: £400 hire. Seats 16 for a meal, 18 for a meeting. Can cater buffet.
-* N7: £400 hire. No sit down meal option, perhaps buffet (TODO). 40 people for seminar. Upstairs, has AV equipment including a projector, but no laptop/pc.
+* N7: £400 hire. No sit down meal option, perhaps buffet (TODO). 40 people for seminar, 25 ish if catered. Upstairs, has AV equipment including a projector, but no laptop/pc.
 * Christopher Smart: Capacity is 10 people. Can cater buffet.   
 * Thomas Gray: Capacity is 14 people. Can cater buffet.  
 
