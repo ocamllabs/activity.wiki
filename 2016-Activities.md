@@ -56,7 +56,7 @@
 
 **OCL: 17 February** (Cambridge, UK)
 
-* [Twelfth Compiler Hacking Session](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html) in N7, Pembroke College. Pre-hack demo by Spiros Eliopolous.
+* [Twelfth Compiler Hacking Session](http://ocamllabs.github.io/compiler-hacking/2016/02/09/compiler-hacking-returns-to-pembroke.html) in N7, Pembroke College. Pre-hack demo by Spiros Eliopoulos.
 
 **[MirageOS Hackathon](http://marrakech2016.mirage.io): 11th-16th March** (Marrakech, Morocco) 
 
