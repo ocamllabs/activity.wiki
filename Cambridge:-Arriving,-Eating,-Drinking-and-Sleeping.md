@@ -1,3 +1,13 @@
+##Arriving
+
+**Train**
+
+* From the airport: 
+
+Heathrow -> Cambridge: Can get the Heathrow Express via Paddington (2 hours, £50) or get the Piccadilly Line on the tube (2 hours, ~£30-£40 depending on peak/off peak travel) to Kings Cross, then overground to Cambridge.
+
+**Car
+
 ##Eat
 
 **Street Food**
