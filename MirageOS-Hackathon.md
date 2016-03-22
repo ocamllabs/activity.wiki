@@ -55,8 +55,8 @@ Meeting at Juice Stand 57 - the place to meet new arrivals, with more French spo
 **Edgar:** runs ocaml meetups in silicon valley. Works at HREF, working on some GCC? R1y ocaml?  
 **Jeremios:** New to OCaml, building a switch with Mirage  
 **Azul:** dps privacy preserving social protocol. Add a mirage server for this protocol. Has already fixed bugs in mirage.  
-**ThomasL:** Original ARP port, lwt visualisation tool. Plans to fix all possible misleading error messages available for above and a library for logging  
-**Mindy:** Worked on Mirage for a few years. Working here on the net library to replace the Qubes firewall machine, and deploying Mirage to EC2.  
+**ThomasL:** Did original ARM port of Mirage and lwt visualisation tool. Plans to fix all possible misleading error messages available for above and a library for logging  
+**Mindy:** Worked on Mirage for a few years. Working here on the NAT library for qubes-mirage-firewall, which replaces the Qubes firewall virtual machine, and on deploying Mirage to EC2.  
 **Joel:** Contractor, does stuff in JS and GO. Nsw in OCaml.   
 **Jena:** Working on syslog: in memory store with Irmin  
 **Ximin:** studying ocaml-otr and ocaml-tls  
@@ -64,7 +64,7 @@ Meeting at Juice Stand 57 - the place to meet new arrivals, with more French spo
 ###From IRC:
 
 **Joel:** Wrote dashboard for Mirage  
-**ThomasL:** Make all projects depend on mirage-platform. Stop testing 4.01  
+**ThomasL:** Make all projects depend on mirage-platform. Stop testing against 4.01.  
 
 Package to stab tuareg in the face? Hahahaha
 
