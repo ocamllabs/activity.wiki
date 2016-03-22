@@ -1,10 +1,8 @@
 ##Welcome to the Activity Wiki!
 
-**Activities over the year**
+**Activities**
 
 Activities are categorised by year and type. Feel free to add any relevant activity to the wiki directly, or email me with anything you'd like me to add: gg417@cl.cam.ac.uk
-
-The categories are: 
 
 * Conferences
 
