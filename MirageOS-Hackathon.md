@@ -32,7 +32,59 @@ A few days before heading up to Marrakech (in a very non-organised fashion, havi
 
 ---
 
-##Canopy Posts  
+## MirageOS + OCaml Newcomers
+*by Alfredo and Sonia*
+
+Our experience in Marrakesh was great. We really enjoyed the place,
+the weather, the food, the people and the atmosphere! I think the
+setting was a great win, there was lot of open space where you could
+find a quiet spot for yourself to concentrate while programming,
+as well as a place with lots of people coding, or a place where you
+could be talking about anything while enjoying the sun, or just hang
+out and get lost for a while in the nice Marrakesh's old city.
+
+We had already learnt some OCaml, but we both are quite new to both
+OCaml and MirageOS, so we decided to work on a project with low entry
+barrier so we could get in the loop more easily. Nevertheless we had to
+invest some time getting more familiar with the specifics of the OCaml
+environment (libraries, packaging, testing frameworks, etc.). Hannes
+kindly helped us getting started, showing us a library (`ocaml-hkdf`) we
+could use to understand this all better, and from here we could start
+writing some code. Having most of the authors (Thomas, David,
+Hannes...) of the libraries we used (`nocrypto`, `cstruct`, `alcotest`,
+`opam`...) there with us was also a win. Finally we managed to release a
+pair of libraries with key derivation functions (`ocaml-pbkdf` and
+`ocaml-scrypt-kdf`), so we are quite happy with the outcome.
+
+The only downside of the hackathon we can think of, if any, is that we
+didn't get too deep into the MirageOS specifics (something we are
+surely willing to fix!), but we wanted to stay focused to keep
+productive and had enough new things to learn.
+
+---
+
+## Hackathon Projects
+*by Ximin Luo* 
+
+Here's a list of things I did during the hackathon:
+
+- Read into ocaml-tls and ocaml-otr implementations, as well as David's "nqsb" TLS paper
+- Talked with David about developing a general pattern for implementing protocols, that allows one to compose components more easily and consistently. He pointed me to many resources that I could learn from and build on top of.
+- Read documents on "Extensible Effects", "Freer Monads" and "Iteratee pattern" by Oleg Kiselyov.
+- Read documents and source code of the Haskell Pipes library by Gabriel Gonzalez.
+- Sent some PRs to Hannes' jackline IM client, for better usability under some graphical environments.
+- Showed some people my ocaml-hello "minimal build scripts" example, and my ocaml emacs scripts.
+- Tested the "solo5" system that runs mirageos on kvm as an alternative to xen.
+
+I'm continuing with the following work in my spare time:
+
+- Read documents and source code of the opam monadlib library with a view to extending this and unifying it with other libraries such as lwt.
+- Using the approach of the Haskel Pipes library to develop a general protocol handler framework. I'm experimenting initially in Haskell but I'd also like to do it in OCaml when the ideas are more solid.
+
+In terms of the event it was great - everything worked out very well, I don't have any suggestions for improvements :)
+
+---
+# Canopy Posts  
 
 **Membership protocol for Mirage:** Andreas: SWIM is a scalable membership protocol based on gossip principles. Aim is to create a Mirage SWIM (mirage-swim) task to run alongside an application task and keeps track of cluster state. The application task can query the SWIM task about the cluster state. Early days, but works on OSX running SWIM task (no application task).
 
