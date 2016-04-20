@@ -1,5 +1,7 @@
 # Hackathon Trip Reports
 
+A huge thanks to everyone who documented their hackathon experience!
+
 ## MirageOS hackathon in Marrakech 
 *Text and images by Enguerrand Decorne*
 
