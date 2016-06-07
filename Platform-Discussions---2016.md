@@ -28,14 +28,14 @@ Lots of effort has been put into reinforcing different components and making the
 * File Formats: General file formats are unchanged, but now easier to handle and extend. `opam` package definition files have lots of extensions:
   - can include `url` and `description`
   - delimited strings allowed
-  - new fields: setenv:`, `extra-sources:`, `build-subdir:`*, `provides:`*, `synopsis:`*, `description:`, and external use `x-foo:` fields
+  - new fields: `setenv:`, `extra-sources:`, `build-subdir:`, `provides:`, `synopsis:`, `description:`, and external use `x-foo:` fields
   - dependencies can be defined conditionally depending on variables set in the switch and the current package - allowing use of generic opam files for multiple package versions
   - upon installation a package can create a `<pkg>.config` file that indicates a dependency on a system file. The system file will then be checked by opam and the package marked for reinstallation if it changes
   - The `remove:` field is, in general, no longer needed since opam now tracks the files installed by every package.
 
 * Opam root layout: 
   - local repo mirrors still in `~/.opam/repo/`, but don't include a given selection of repositories, enabling each switch to define its own selection of repositories and universe of available packages
-  - no more caching of packages in `~/.opam/packages*/` as the definitions can now be switch-specific. Only a generic cache of archives, by hash, is stored globally
+  - no more caching of packages in `~/.opam/packages/` as the definitions can now be switch-specific. Only a generic cache of archives, by hash, is stored globally
   - switch directories can now be defined anywhere, using the `opam local` command that defines a "sandbox" switch for use in a given project locally. Current state of the switch is in a readable file `switch-state` there
 
 #### Example new workflows
