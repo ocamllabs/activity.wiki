@@ -23,6 +23,7 @@ A cohesive build system
 * Assemblage
   - Is this a viable option/project to continue with as it currently stands?
 * Topkg (and associates)
+* Carcass
 * ocamlbuild
 * Jenga (Jane Street)
 * CommonML/Jengaroot (Reason)
