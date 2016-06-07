@@ -1,8 +1,8 @@
-## Agenda for first platform discussion ##
+## OCaml Platform Discussions ##
 
 Scheduled for 17:00 BST (UTC+1) on Weds 8th June. Fortnightly future meetings on Wednesdays at 16:00 BST (UTC+1).
 
-### OCaml platform ###
+## OCaml platform ##
 
 The OCaml Platform focusses on providing the tooling to assemble, build, test and document a set of packages suitable to a particular problem domain. Example domains include the Core standard library from Jane Street, the Ocsigen client and
 server web framework that compiles OCaml into JavaScript, the Mirage unikernel operating system, Docker and Reason.
@@ -14,7 +14,9 @@ OCaml Platform submission 2015: https://github.com/ocamllabs/papers/blob/master/
 
 ----
 
+## Agenda: 8th June 2016 ##
 
+This meeting will focus on OPAM 2.0 developments and an update on the status of codoc/odoc.
 
 ### OPAM2
 Building on additions from the 1.2 branch that provided more flexibility and UI improvements, OPAM 2.0 strives to be more flexible and robust while supporting more use-cases and workflows.
@@ -62,28 +64,8 @@ Lots of effort has been put into reinforcing different components and making the
 
 ----
 
-### Develop
-IDE improvements and focus
-* Merlin
+### Documentation ###
 
-### Build
-A cohesive build system
+* odoc: status and future plans
 
-* Assemblage
-  - Is this a viable option/project to continue with as it currently stands?
-* Topkg (and associates)
-* Carcass
-* ocamlbuild
-* Jenga (Jane Street)
-* CommonML/Jengaroot (Reason)
-
-### Test
-* Bulk builds (Docker)
-* CISO
-
-### Docs
-* odoc (Jane Street)
-  - current status
-  - can it easily be used with other workflows e.g. by Reason?
-* ocamldoc
 
