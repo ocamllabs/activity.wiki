@@ -13,7 +13,7 @@ https://github.com/ocaml-doc
  - Daniel started preliminary work on a mysterious library and tool whose synopsis is `Mine OCaml package installs`.
 
 * Testing
- - Native windows support - fdopen's mingw repo, david allsop
+ - Native windows support - fdopen's mingw repo, David Allsopp
  - UROP interns have started: UI and CI pipeline
 
 * Merlin
