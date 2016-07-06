@@ -1,6 +1,32 @@
 ## OCaml Platform Discussions ##
 
-Scheduled for 17:00 BST (UTC+1) on Weds 8th June. Fortnightly future meetings on Wednesdays at 16:00 BST (UTC+1).
+Fortnightly meetings on Wednesdays at 16:00 BST (UTC+1).
+
+### 6/7/2016 ###
+
+AGENDA
+
+* Odoc
+https://github.com/ocaml-doc
+ - All packages of ocaml-doc migrated to topkg and ready to be released - PR's now merged
+ - Markdown manual pages
+
+* Testing
+ - Native windows support - fdopen's mingw repo, david allsop
+ - UROP interns have started: UI and CI pipeline
+
+* Merlin
+ - Matching behaviour/performance to previous release - how is that progressing?
+ - merlin-destruct for Reason
+
+* Ctypes
+ - default jengaboots to avoid build system problems?
+ - ppx -> binding - how is this going?
+
+* Opam 2
+ - any updates?
+
+----
 
 ## OCaml platform ##
 
