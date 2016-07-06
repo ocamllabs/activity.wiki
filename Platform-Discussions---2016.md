@@ -10,6 +10,7 @@ AGENDA
 https://github.com/ocaml-doc
  - All packages of ocaml-doc migrated to topkg and ready to be released - PR's now merged
  - Markdown manual pages
+ - Daniel started preliminary work on a mysterious tool whose synopsis is `Mine OCaml package installs`.
 
 * Testing
  - Native windows support - fdopen's mingw repo, david allsop
