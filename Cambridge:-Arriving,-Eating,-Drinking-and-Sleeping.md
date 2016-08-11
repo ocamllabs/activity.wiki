@@ -4,21 +4,21 @@
 
 * From the airport: 
 
-Heathrow -> Cambridge: Can get the Heathrow Express via Paddington (2 hours, £50) or get the Piccadilly Line on the tube (2 hours, ~£30-£40 depending on peak/off peak travel) to Kings Cross, then overground to Cambridge.
-
-**Car
+Heathrow -> Cambridge: Can get the Heathrow Express via Paddington (2 hours, £50) or get the Piccadilly Line on the tube to Kings Cross, then overground to Cambridge.
 
 ##Eat
 
 **Street Food**
 
-[FoodParkCam](http://www.foodparkcam.com/traders.html): Various vans appearing centrally and out at West Cambridge.
+[FoodParkCam](http://www.foodparkcam.com/traders.html): Various vans on Wednesdays at West Cambridge by the lake.
 
 * **[Steak and Honour](http://www.steakandhonour.co.uk/):** Gourmet beef burgers (with meat from Cambridge cows) and the Shroom vegetarian burger. Also serve fries depending on which Citroen H van you chase. [@steakandhonor](https://twitter.com/steakandhonour) for updates on locations and timings. Usually at West Cambridge on Wednesdays 12-2pm, and Hot Numbers Gwydir St on Friday 6pm-9pm.
 
 * **[Tin Kitchen](http://www.tinkitchencatering.co.uk/):** Artisan ciabatta rolls, soups and salads. Usually one vegetarian option. [@Tin_kitchen](https://twitter.com/Tin_kitchen) for updates on locations and timings.
 
 * **[Wandering Yak](http://wanderingyak.co.uk/):** Vegetarian Middle Eastern food including falafel, tofu, halloumi and houmous. They do amazing sweet potato fries. [@Wanderingyak](https://twitter.com/Wanderingyak) for updates on locations and timings.
+
+* **[Nanna Mexico](http://www.nannamexico.com/):** Burritos van every Tuesday and Thursday at West Cambridge on Clerk Maxwell Road.
 
 **Eat-In**
 
