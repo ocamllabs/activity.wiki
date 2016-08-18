@@ -69,6 +69,20 @@ Heathrow -> Cambridge: Can get the Heathrow Express via Paddington (2 hours, £5
 
 * **[The Railway Lodge](http://www.cambridge-guesthouse-accommodation.co.uk/):** [Tenison Road](https://www.google.co.uk/maps/place/Railway+Lodge+Guest+House/@52.196015,0.1346313,15z/data=!4m2!3m1!1s0x0:0x58c863a1aea638e5?sa=X&ved=0ahUKEwjGrNfLm9vJAhVHWhQKHajfA10Q_BIIcTAK). 2 minute walk from the train station. £65 per room per night, breakfast included, served between 7:15am-9am. Call 01223 467688 to book with Anthony King.
 
+* **[Churchill College B+B](https://www.chu.cam.ac.uk/conferences/services/bandb/):** 5 min walk from the Computer Lab in West Cambridge.
+
+* **[Robinson College B+B](http://www.robinson.cam.ac.uk/conferences/stay):** 10 min walk from the Computer Lab in West Cambridge, near the river.
+
+**Hotels**
+
+* **[Hilton Double Tree](http://doubletree3.hilton.com/en/hotels/united-kingdom/doubletree-by-hilton-hotel-cambridge-city-centre-STNCBDI/index.html?WT.mc_id=zELWAKN0EMEA1DT2DMH3LocalSearch4DGGenericx6STNCBDI):** 15 min walk from the Computer Lab, centrally located on the river Cam.
+
+* **[Varsity Hotel](http://www.thevarsityhotel.co.uk/):** Located near Castle Hill, 15 min walk from the Computer Lab. Also has a spa.
+
+* **[Royal Cambridge Hotel](http://www.sjhotels.co.uk/cambridge):** Located on the edge of the city centre, walking distance from the river.
+
+* **[Travelodge](https://www.travelodge.co.uk/hotels/255/Cambridge-Central-hotel?WT.tsrc=GHA_Organic&utm_campaign=GHA_Cambridge%20Central&utm_medium=GHA_Organic&utm_source=google):** Two locations - one centrally on the Cambridge Leisure Park; the other just outside of the city centre near Mill Road.
+
 **Self-Catering**
 
 * **[Homerton House](https://www.booking.com/hotel/gb/homerton-house-apartments.en-gb.html?label=gen173bo-17CAQoggJCH3NlYXJjaF9ob21lcnRvbiBob3VzZSBjYW1icmlkZ2VIM1gDaFCIAQGYAS64AQTIAQTYAQHoAQH4AQOSAgF5mAIC;sid=96d156c7994d3b8948ab233ffac27166;dcid=4;ac_suggestion_list_length=1;class_interval=1;csflt=%7B%7D;group_adults=2;label_click=undef;offset=0;offset_unavail=1;review_score_group=empty;room1=A%2CA;sb_price_type=total;score_min=0;si=ai%2Cco%2Cci%2Cre%2Cdi;ss=homerton+house+cambridge;ss_raw=homerton+house;ssb=empty;srpos=1;origin=search):** [Cherry Hinton Road](https://www.google.co.uk/maps/place/Homerton+House,+Homerton+St,+Cambridge,+Cambridgeshire+CB2+8NZ/@52.1889589,0.1329915,16.62z/data=!4m2!3m1!1s0x47d87a78568cd957:0x36d4dc22c8274066). 4 fully furnished apartments.£80-110 per night depending on dates.
