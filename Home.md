@@ -21,7 +21,7 @@ I'd like to know about all the things you are up to, and if you can provide link
 
 ---
 
-**Cambridge: Eat, Drink and Sleep**
+**[Cambridge: Eat, Drink and Sleep](https://github.com/ocamllabs/activity/wiki/Cambridge:-Arriving,-Eating,-Drinking-and-Sleeping)**
 
 Please add any places you can recommend for our visitors.
 
