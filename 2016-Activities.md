@@ -46,7 +46,39 @@
 
 * Anil Madhavapeddy.
 
+**[LDN Functionals](http://www.meetup.com/London-Functionals/): 14th June**
+
+* [The functional innards of Docker for Mac and Windows](https://youtu.be/zqFDEDl5Zes). Anil Madhavapeddy.
+
+**[LDN Functionals](http://www.meetup.com/London-Functionals/): 2nd August**
+
+* [OCaml Multicore and Programming with Reagents](https://youtu.be/qRWTws_YPBA). KC Sivaramakrishnan.
+
+**London Facebook Faculty Summit: 14th September**
+
+* [Effective parallelism with Reagents](https://ocaml.io/images/1/11/Effective_Parallelism_with_Reagents.pdf). KC Sivaramakrishnan.
+
+**Rustat Conference: 29th September 2016**
+
+* Anil Madhavapeddy and KC Sivaramakrishnan talked about the inner workings of DataKit and DataBox.
+
 ---
+
+# **[NetOS Talklets](http://talks.cam.ac.uk/show/archive/10085)**
+
+**[Unanimous Revisited: Distributed consensus for geo-replication](http://talks.cam.ac.uk/talk/index/63953) - 2nd Feb 2016** 
+* Heidi Howard
+
+**[Managing Infrastructure as code with Puppet](http://talks.cam.ac.uk/talk/index/64293) - 16th Feb 2016** 
+* Gareth Rushgrove 
+
+**[Towards Compilation of Affine Algebraic Effect Handlers](http://talks.cam.ac.uk/talk/index/66823) - 26th April 2016**
+* Daniel Hillerström
+
+**[Approximate Computing](http://talks.cam.ac.uk/talk/index/66823) - 19th July 2016**
+* Philip Dexter
+
+---- 
 
 # **Meetups/Compiler Hacking**
 
@@ -64,14 +96,36 @@
 
 # **Papers**
 
-**PEPM - January**
+## January
 
 * [Staging Generic Programming](https://yallop.github.io/metaocaml-syb/staging-generic-programming.pdf). Jeremy Yallop. *To be published in Proceedings of the 2016 ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation* WINNER OF BEST PAPER AWARD.
 
-**TRON - February**
+## February
 
 * Not-quite-so-broken TLS 1.3: Mechanised Conformance Checking. David Kaloper Merskinjak & Hannes Mehnert. *To be published in the TRON 2016 Workshop Technical Programme*
 
-**FLOPS - March**
+## March
 
 * [Declarative foreign function binding through generic programming](http://ocamllabs.github.io/ocaml-ctypes/ctypes.pdf). Jeremy Yallop, David Sheets and Anil Madhavapeddy.  *To be published in the proceedings of Thirteenth International Symposium on Functional and Logic Programming*
+
+* [Representation without Taxation: A Uniform, Low-Overhead and High-Level Interface to Eventually Consistent Key-Value Stores](http://kcsrk.info/papers/quelea_ieee16.pdf). KC Sivaramakrishnan, Gowtham Kaki and Suresh Jagannathan. *IEEE Data Engineering Bulletin, 39(1): 52-64*
+
+## April
+
+* [Composable Scheduler Activations for Haskell](http://kcsrk.info/papers/schedact_jfp16.pdf). KC Sivaramakrishnan, Tim Harris, Simon Marlow and Simon Peyton Jones. *Journal of Functional Programming (JFP) 2016*
+
+## September
+
+### [OCaml Workshop](https://ocaml.org/meetings/ocaml/2016/)
+
+* [Lock-free programming for the masses](http://kcsrk.info/papers/reagents_ocaml16.pdf0). KC Sivaramakrishnan and Théo Laurent. *OCaml Workshop 2016*
+
+* [Effective Concurrency with Algebraic Effects](http://kcsrk.info/papers/effects_ocaml15.pdf). Stephen Dolan, Leo White, KC Sivaramakrishnan, Jeremy Yallop and Anil Madhavapeddy. *OCaml Workshop*
+
+### ML Workshop
+
+* [Compiling Links Effect Handlers to the OCaml Backend](http://kcsrk.info/papers/links_ocaml_ml16.pdf). Daniel Hilleström, Sam Lindley and KC Sivaramakrishnan. *ML Workshop 2016*
+
+* [Eff Directly in OCaml](http://kcsrk.info/papers/eff_ocaml_ml16.pdf). Oleg Kiselyov and KC Sivaramakrishnan. *ML Workshop*
+
+* [Migrating MultiMLton to the Cloud](http://kcsrk.info/papers/mmcloud_mlw13.pdf). KC Sivaramakrishnan, Lukasz Ziarek and Suresh Jagannathan. *ML Workshop*
