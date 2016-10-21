@@ -66,7 +66,20 @@
 
 # OCaml Workshop
 
+---
 
+# **Intern Projects**
+
+* Romain Calascibetta | Parsing your email with Mr Mime | [Abstract](http://din.osau.re/mrmime.pdf)
+* Enguerrand Decorne | Drop-in replacement for libtls | [Abstract](https://www.cl.cam.ac.uk/~jdy22/papers/ocaml-inside-a-drop-in-replacement-for-libtls.pdf)
+* Armaël Guéneau | Compiling algebraic effects to JavaScript using js_of_ocaml | 
+* Philip Dexter | Approximate computing and loop perforation in OCaml | [Article](https://phfilip.com/)
+* Olivier Nicole | Macros in OCaml | [Proposal](https://github.com/ocamllabs/Projects/blob/master/MacrosProposal2016:17.pdf)
+* Qi Li
+* Liang Wang
+
+* UROP: Ciaran Lawlor
+* UROP: Joel Jakubovic
 
 ---
 
