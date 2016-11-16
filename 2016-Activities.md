@@ -62,6 +62,14 @@
 
 * Anil Madhavapeddy and KC Sivaramakrishnan talked about the inner workings of DataKit and DataBox.
 
+**[SPLS](https://msp-strath.github.io/spls-16/), Edinburgh: 9th November 2016**
+
+* Stephen Dolan talked about Irrelevant Classical Logic in Agda
+
+**LCFS, Edinburgh: 8th November 2016**
+
+* Stephen Dolan presented his work with Alan Mycroft on [Polymorphism, Subtyping and Type Inference in MLsub](http://www.cl.cam.ac.uk/~sd601/lfcs_slides.pdf)
+
 ---
 
 # OCaml Workshop
