@@ -30,6 +30,10 @@
 
 * Declarative foreign function binding through generic programming. Jeremy Yallop, David Sheets and Anil Madhavapeddy.
 
+**[CodeMesh](http://www.codemesh.io/codemesh#programme): 4th November** (London, UK)
+
+* [Distributed Consensus: Making the Impossible Possible](http://www.codemesh.io/codemesh/heidi-howard). Heidi Howard.
+
 ---
 
 # **Other talks/presentations**
