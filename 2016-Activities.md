@@ -142,7 +142,7 @@
 
 ## February
 
-* Not-quite-so-broken TLS 1.3: Mechanised Conformance Checking. David Kaloper Merskinjak & Hannes Mehnert. *To be published in the TRON 2016 Workshop Technical Programme*
+* [Not-quite-so-broken TLS 1.3: Mechanised Conformance Checking](https://tron.nqsb.io). David Kaloper Merskinjak & Hannes Mehnert. *To be published in the TRON 2016 Workshop Technical Programme*
 
 ## March
 
