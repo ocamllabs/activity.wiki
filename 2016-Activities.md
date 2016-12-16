@@ -109,11 +109,14 @@
 **[Approximate Computing](http://talks.cam.ac.uk/talk/index/66823) - 19th July 2016**
 * Philip Dexter
 
-**[Flexible Paxos: Reaching Agreement Without Majorities](http://talks.cam.ac.uk/show/index/8316) - 10th November 2016
+**[Flexible Paxos: Reaching Agreement Without Majorities](http://talks.cam.ac.uk/show/index/8316) - 10th November 2016**  
 * Heidi Howard
 
-**[Getting higher network performance on MirageOS](http://talks.cam.ac.uk/talk/index/68997) - 15th November 2016
+**[Getting higher network performance on MirageOS](http://talks.cam.ac.uk/talk/index/68997) - 15th November 2016**  
 * Takayuki Imada
+
+**[Polymorphism, subtyping and type inference in MLsub](http://talks.cam.ac.uk/talk/index/69531) - 16th December 2016**  
+* Stephen Dolan
 
 ---- 
 
