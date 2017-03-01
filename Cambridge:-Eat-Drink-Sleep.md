@@ -75,6 +75,8 @@
 
 * **[Travelodge](https://www.travelodge.co.uk/hotels/255/Cambridge-Central-hotel?WT.tsrc=GHA_Organic&utm_campaign=GHA_Cambridge%20Central&utm_medium=GHA_Organic&utm_source=google):** Two locations - one centrally on the Cambridge Leisure Park; the other just outside of the city centre near Mill Road.
 
+* **[Ibis](http://www.accorhotels.com/gb/hotel-8548-ibis-cambridge-central-station-/index.shtml): **At Cambridge train station.
+
 **Self-Catering**
 
 * **[Homerton House](https://www.booking.com/hotel/gb/homerton-house-apartments.en-gb.html?label=gen173bo-17CAQoggJCH3NlYXJjaF9ob21lcnRvbiBob3VzZSBjYW1icmlkZ2VIM1gDaFCIAQGYAS64AQTIAQTYAQHoAQH4AQOSAgF5mAIC;sid=96d156c7994d3b8948ab233ffac27166;dcid=4;ac_suggestion_list_length=1;class_interval=1;csflt=%7B%7D;group_adults=2;label_click=undef;offset=0;offset_unavail=1;review_score_group=empty;room1=A%2CA;sb_price_type=total;score_min=0;si=ai%2Cco%2Cci%2Cre%2Cdi;ss=homerton+house+cambridge;ss_raw=homerton+house;ssb=empty;srpos=1;origin=search):** [Cherry Hinton Road](https://www.google.co.uk/maps/place/Homerton+House,+Homerton+St,+Cambridge,+Cambridgeshire+CB2+8NZ/@52.1889589,0.1329915,16.62z/data=!4m2!3m1!1s0x47d87a78568cd957:0x36d4dc22c8274066). 4 fully furnished apartments.£80-110 per night depending on dates.
