@@ -2,6 +2,8 @@
 
 **Street Food**
 
+There is an abundance of street food-style vans/shacks around Cambridge now, a small selection of which are below.
+
 [FoodParkCam](http://www.foodparkcam.com/traders.html): Various vans on Wednesdays at West Cambridge by the lake.
 
 * **[Steak and Honour](http://www.steakandhonour.co.uk/):** Gourmet beef burgers (with meat from Cambridge cows) and the Shroom vegetarian burger. Also serve fries depending on which Citroen H van you chase. [@steakandhonor](https://twitter.com/steakandhonour) for updates on locations and timings. Usually at West Cambridge on Wednesdays 12-2pm, and Hot Numbers Gwydir St on Friday 6pm-9pm.
@@ -13,6 +15,8 @@
 * **[Nanna Mexico](http://www.nannamexico.com/):** Burritos van every Tuesday and Thursday at West Cambridge on Clerk Maxwell Road.
 
 **Eat-In**
+
+By no means exhaustive, but a range of well-priced tasty places.
 
 * **[Yippee Noodles](http://www.yippeenoodlebar.co.uk/):** [King Street](https://www.google.co.uk/maps/place/Yippee+Noodle+Bar/@52.2074067,0.1204157,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87095d0caa459:0x55b72d65c0e00f66?hl=en&hl=en), central Cambridge. Informal noodle bar with delicious sides and rice dishes too. Huge portions for a very affordable price. 
 
@@ -41,6 +45,10 @@
 
 * **[Espresso Library](http://www.espressolibrary.com/):** [East Road](https://www.google.co.uk/maps/place/Espresso+Library/@52.2033198,0.1294635,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8709022ad0011:0x1a997668e07cb99e). Coffee, art and cycling cafe. Often show cycling races on the projector, open in the evening for wine, beer and gin. Excellent food, including a wide range of vegetarian and vegan options. **Free but variable Wi-Fi**.
 
+* **[Tom's Cakes](http://www.tomscakes.co.uk/):** [Mill Road](https://www.google.co.uk/maps/place/Tom's+Cakes/@52.2011579,0.1342607,15z/data=!4m2!3m1!1s0x0:0x4419cf753779842b?sa=X&ved=0ahUKEwjF4dGyk7XSAhUEIcAKHcyIDhIQ_BIIdTAK). Small-batch, handmade cakes and biscuits; good coffee.
+
+* **[Afternoon Tease](https://afternoontease.co.uk/):** [King Street](https://www.google.co.uk/maps/place/Afternoon+Tease/@52.2074063,0.1227972,15z/data=!4m5!3m4!1s0x0:0x5ddf577bc2d50962!8m2!3d52.2074063!4d0.1227972). Homemade cakes, breakfast, brunch and lunch.
+
 **Bars/Pubs**
 
 * **[196](https://www.google.co.uk/maps/place/196+Meze+Bar+%26+Restaurant/@52.1976354,0.141982,17z/data=!3m1!4b1!4m2!3m1!1s0x47d870875e6b33e9:0xa74f7aa960f0e792):** [Mill Road](https://www.google.co.uk/maps/place/196+Meze+Bar+%26+Restaurant/@52.1976354,0.141982,17z/data=!3m1!4b1!4m2!3m1!1s0x47d870875e6b33e9:0xa74f7aa960f0e792). Amazing cocktails served in a tiny, dark bar, with delicious tapas-style snacks. Impeccable service, reasonably priced and unusual drinks. Don't turn up with a huge group - they'll struggle to seat you all.
@@ -54,6 +62,10 @@
 * **[The Free Press](http://www.freepresspub.com/):** [Prospect Row](https://www.google.co.uk/maps/place/The+Free+Press/@52.2047563,0.128148,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87091b2290fa1:0xd745507b92a4dece?hl=en&hl=en). Century-old pub with a fireplace, good beer, food and boardgames. Avoid using your mobile phone or incur a fine!
 
 * **[The Snug](http://thesnugbar.co.uk/):** [East Road](https://www.google.co.uk/maps/place/The+Snug/@52.2054056,0.1317607,17z/data=!3m1!4b1!4m2!3m1!1s0x47d8708e41c3dc9b:0x530cdf90ac79d33a?hl=en&hl=en). [Lensfield Road](https://www.google.co.uk/maps/place/The+Snug+Bar+Lensfield+Road/@52.1979575,0.1207568,17z/data=!3m1!4b1!4m2!3m1!1s0x47d87098e62e4a3d:0x4a2beb19ca294a4e?hl=en&hl=en). 2-for-1 cocktails most evenings between 7-9pm. Also serves food, mainly of the deep-fried variety.
+
+* **[The Geldart](http://www.the-geldart.co.uk/):** [Ainsworth Street](https://www.google.co.uk/maps/place/The+Geldart/@52.203694,0.142245,15z/data=!4m2!3m1!1s0x0:0x6828525eee7fe360?sa=X&ved=0ahUKEwiH6tjRlLXSAhVnCcAKHaKMChoQ_BIIbTAO). Great live music, excellent whiskey, unusual food including Croc & Roo on Elvis' infamous Hot Rocks!
+
+* **[The Castle Inn](http://www.the-castle-inn.co.uk/):** [Castle Street](https://www.google.co.uk/maps/place/The+Castle+Inn/@52.21194,0.1135688,15z/data=!4m2!3m1!1s0x0:0x2e16dd026ab76e38?sa=X&ved=0ahUKEwjtxKCQlbXSAhXlAsAKHbDtCIEQ_BIIcDAK). Good food, good ale.
 
 ##Sleep
 
