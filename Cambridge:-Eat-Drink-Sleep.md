@@ -87,7 +87,7 @@ By no means exhaustive, but a range of well-priced tasty places.
 
 * **[Travelodge](https://www.travelodge.co.uk/hotels/255/Cambridge-Central-hotel?WT.tsrc=GHA_Organic&utm_campaign=GHA_Cambridge%20Central&utm_medium=GHA_Organic&utm_source=google):** Two locations - one centrally on the Cambridge Leisure Park; the other just outside of the city centre near Mill Road.
 
-* **[Ibis](http://www.accorhotels.com/gb/hotel-8548-ibis-cambridge-central-station-/index.shtml): **At Cambridge train station.
+* **[Ibis](http://www.accorhotels.com/gb/hotel-8548-ibis-cambridge-central-station-/index.shtml):** At Cambridge train station.
 
 **Self-Catering**
 
